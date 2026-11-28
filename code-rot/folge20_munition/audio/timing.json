@@ -1,0 +1,648 @@
+{
+ "gesamt": 64.120816,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "sprech_ende": 5.2,
+   "words": [
+    {
+     "w": "Wie",
+     "start": 0.0,
+     "ende": 0.24
+    },
+    {
+     "w": "lange",
+     "start": 0.293,
+     "ende": 0.56
+    },
+    {
+     "w": "könnte",
+     "start": 0.617,
+     "ende": 0.96
+    },
+    {
+     "w": "Deutschland",
+     "start": 1.02,
+     "ende": 1.68
+    },
+    {
+     "w": "im",
+     "start": 1.733,
+     "ende": 1.84
+    },
+    {
+     "w": "Krieg",
+     "start": 1.92,
+     "ende": 2.24
+    },
+    {
+     "w": "kämpfen?",
+     "start": 2.293,
+     "ende": 3.04
+    },
+    {
+     "w": "Die",
+     "start": 3.22,
+     "ende": 3.76
+    },
+    {
+     "w": "Antwort",
+     "start": 3.83,
+     "ende": 4.32
+    },
+    {
+     "w": "ist",
+     "start": 4.4,
+     "ende": 4.64
+    },
+    {
+     "w": "*geheim*.",
+     "start": 4.693,
+     "ende": 5.2
+    }
+   ],
+   "schnitt": 0.0,
+   "ende": 5.44
+  },
+  {
+   "i": 1,
+   "start": 5.5,
+   "sprech_ende": 10.56,
+   "words": [
+    {
+     "w": "Die",
+     "start": 5.5,
+     "ende": 5.8373333333333335
+    },
+    {
+     "w": "NATO",
+     "start": 5.8373333333333335,
+     "ende": 6.287111111111111
+    },
+    {
+     "w": "verlangt",
+     "start": 6.287111111111111,
+     "ende": 7.1866666666666665
+    },
+    {
+     "w": "Munition",
+     "start": 7.1866666666666665,
+     "ende": 8.086222222222222
+    },
+    {
+     "w": "für",
+     "start": 8.086222222222222,
+     "ende": 8.423555555555556
+    },
+    {
+     "w": "mindestens",
+     "start": 8.423555555555556,
+     "ende": 9.548000000000002
+    },
+    {
+     "w": "30",
+     "start": 9.548000000000002,
+     "ende": 9.77288888888889
+    },
+    {
+     "w": "*Tage*.",
+     "start": 9.77288888888889,
+     "ende": 10.56
+    }
+   ],
+   "schnitt": 5.44,
+   "ende": 10.687
+  },
+  {
+   "i": 2,
+   "start": 10.747,
+   "sprech_ende": 16.08,
+   "words": [
+    {
+     "w": "In",
+     "start": 10.747,
+     "ende": 11.12
+    },
+    {
+     "w": "Papieren",
+     "start": 11.2,
+     "ende": 11.76
+    },
+    {
+     "w": "des",
+     "start": 11.8,
+     "ende": 11.92
+    },
+    {
+     "w": "Bundestags",
+     "start": 11.984,
+     "ende": 12.72
+    },
+    {
+     "w": "steht:",
+     "start": 12.787,
+     "ende": 13.6
+    },
+    {
+     "w": "Das",
+     "start": 13.74,
+     "ende": 14.16
+    },
+    {
+     "w": "schafft",
+     "start": 14.26,
+     "ende": 14.72
+    },
+    {
+     "w": "die",
+     "start": 14.74,
+     "ende": 14.8
+    },
+    {
+     "w": "Bundeswehr",
+     "start": 14.869,
+     "ende": 15.44
+    },
+    {
+     "w": "*nicht*.",
+     "start": 15.493,
+     "ende": 16.08
+    }
+   ],
+   "schnitt": 10.687,
+   "ende": 16.313000000000002
+  },
+  {
+   "i": 3,
+   "start": 16.373,
+   "sprech_ende": 20.72,
+   "words": [
+    {
+     "w": "In",
+     "start": 16.373,
+     "ende": 16.96
+    },
+    {
+     "w": "Medienberichten",
+     "start": 17.0,
+     "ende": 17.92
+    },
+    {
+     "w": "war",
+     "start": 17.98,
+     "ende": 18.16
+    },
+    {
+     "w": "sogar",
+     "start": 18.213,
+     "ende": 18.48
+    },
+    {
+     "w": "von",
+     "start": 18.56,
+     "ende": 18.8
+    },
+    {
+     "w": "nur",
+     "start": 18.84,
+     "ende": 18.96
+    },
+    {
+     "w": "zwei",
+     "start": 19.04,
+     "ende": 19.36
+    },
+    {
+     "w": "*Tagen*",
+     "start": 19.44,
+     "ende": 19.84
+    },
+    {
+     "w": "die",
+     "start": 19.88,
+     "ende": 20.0
+    },
+    {
+     "w": "Rede.",
+     "start": 20.08,
+     "ende": 20.72
+    }
+   ],
+   "schnitt": 16.313000000000002,
+   "ende": 20.860000000000003
+  },
+  {
+   "i": 4,
+   "start": 20.92,
+   "sprech_ende": 29.2,
+   "words": [
+    {
+     "w": "Die",
+     "start": 20.92,
+     "ende": 21.2512
+    },
+    {
+     "w": "Wehrbeauftragte",
+     "start": 21.2512,
+     "ende": 22.9072
+    },
+    {
+     "w": "warnte",
+     "start": 22.9072,
+     "ende": 23.5696
+    },
+    {
+     "w": "2022:",
+     "start": 23.5696,
+     "ende": 24.1216
+    },
+    {
+     "w": "Im",
+     "start": 24.1216,
+     "ende": 24.3424
+    },
+    {
+     "w": "Ernstfall",
+     "start": 24.3424,
+     "ende": 25.336000000000002
+    },
+    {
+     "w": "könnte",
+     "start": 25.336000000000002,
+     "ende": 25.9984
+    },
+    {
+     "w": "die",
+     "start": 25.9984,
+     "ende": 26.3296
+    },
+    {
+     "w": "Munition",
+     "start": 26.3296,
+     "ende": 27.2128
+    },
+    {
+     "w": "schnell",
+     "start": 27.2128,
+     "ende": 27.985599999999998
+    },
+    {
+     "w": "*ausgehen*.",
+     "start": 27.985599999999998,
+     "ende": 29.2
+    }
+   ],
+   "schnitt": 20.860000000000003,
+   "ende": 29.360000000000003
+  },
+  {
+   "i": 5,
+   "start": 29.42,
+   "sprech_ende": 33.88,
+   "words": [
+    {
+     "w": "Der",
+     "start": 29.42,
+     "ende": 30.08
+    },
+    {
+     "w": "Grund:",
+     "start": 30.16,
+     "ende": 30.64
+    },
+    {
+     "w": "Jahrzehntelang",
+     "start": 30.848,
+     "ende": 32.4
+    },
+    {
+     "w": "wurde",
+     "start": 32.453,
+     "ende": 32.72
+    },
+    {
+     "w": "*gespart*.",
+     "start": 32.78,
+     "ende": 33.88
+    }
+   ],
+   "schnitt": 29.360000000000003,
+   "ende": 33.949999999999996
+  },
+  {
+   "i": 6,
+   "start": 34.01,
+   "sprech_ende": 37.76,
+   "words": [
+    {
+     "w": "Munition",
+     "start": 34.01,
+     "ende": 34.88
+    },
+    {
+     "w": "stand",
+     "start": 34.947,
+     "ende": 35.28
+    },
+    {
+     "w": "nicht",
+     "start": 35.32,
+     "ende": 35.52
+    },
+    {
+     "w": "weit",
+     "start": 35.584,
+     "ende": 35.84
+    },
+    {
+     "w": "oben",
+     "start": 35.904,
+     "ende": 36.16
+    },
+    {
+     "w": "auf",
+     "start": 36.22,
+     "ende": 36.4
+    },
+    {
+     "w": "der",
+     "start": 36.42,
+     "ende": 36.48
+    },
+    {
+     "w": "*Einkaufsliste*.",
+     "start": 36.56,
+     "ende": 37.76
+    }
+   ],
+   "schnitt": 33.949999999999996,
+   "ende": 37.887
+  },
+  {
+   "i": 7,
+   "start": 37.947,
+   "sprech_ende": 41.76,
+   "words": [
+    {
+     "w": "Jetzt",
+     "start": 37.947,
+     "ende": 38.88
+    },
+    {
+     "w": "fließen",
+     "start": 38.933,
+     "ende": 39.36
+    },
+    {
+     "w": "Milliarden",
+     "start": 39.427,
+     "ende": 40.16
+    },
+    {
+     "w": "in",
+     "start": 40.24,
+     "ende": 40.4
+    },
+    {
+     "w": "neue",
+     "start": 40.448,
+     "ende": 40.64
+    },
+    {
+     "w": "*Munition*.",
+     "start": 40.7,
+     "ende": 41.76
+    }
+   ],
+   "schnitt": 37.887,
+   "ende": 41.876
+  },
+  {
+   "i": 8,
+   "start": 41.936,
+   "sprech_ende": 46.48,
+   "words": [
+    {
+     "w": "Aber",
+     "start": 41.936,
+     "ende": 42.64
+    },
+    {
+     "w": "die",
+     "start": 42.68,
+     "ende": 42.8
+    },
+    {
+     "w": "Industrie",
+     "start": 42.857,
+     "ende": 43.52
+    },
+    {
+     "w": "kommt",
+     "start": 43.64,
+     "ende": 44.24
+    },
+    {
+     "w": "mit",
+     "start": 44.3,
+     "ende": 44.48
+    },
+    {
+     "w": "dem",
+     "start": 44.52,
+     "ende": 44.64
+    },
+    {
+     "w": "Bauen",
+     "start": 44.68,
+     "ende": 45.12
+    },
+    {
+     "w": "kaum",
+     "start": 45.2,
+     "ende": 45.52
+    },
+    {
+     "w": "*hinterher*.",
+     "start": 45.577,
+     "ende": 46.48
+    }
+   ],
+   "schnitt": 41.876,
+   "ende": 46.68
+  },
+  {
+   "i": 9,
+   "start": 46.74,
+   "sprech_ende": 54.0,
+   "words": [
+    {
+     "w": "Und",
+     "start": 46.74,
+     "ende": 47.52
+    },
+    {
+     "w": "wie",
+     "start": 47.58,
+     "ende": 47.76
+    },
+    {
+     "w": "viel",
+     "start": 47.84,
+     "ende": 48.16
+    },
+    {
+     "w": "heute",
+     "start": 48.213,
+     "ende": 48.48
+    },
+    {
+     "w": "im",
+     "start": 48.533,
+     "ende": 48.64
+    },
+    {
+     "w": "Lager",
+     "start": 48.72,
+     "ende": 49.12
+    },
+    {
+     "w": "liegt?",
+     "start": 49.173,
+     "ende": 49.76
+    },
+    {
+     "w": "Das",
+     "start": 49.92,
+     "ende": 50.4
+    },
+    {
+     "w": "sagt",
+     "start": 50.528,
+     "ende": 51.04
+    },
+    {
+     "w": "niemand.",
+     "start": 51.067,
+     "ende": 52.12
+    },
+    {
+     "w": "Aus",
+     "start": 52.25,
+     "ende": 52.64
+    },
+    {
+     "w": "*Sicherheitsgründen*.",
+     "start": 52.686,
+     "ende": 54.0
+    }
+   ],
+   "schnitt": 46.68,
+   "ende": 54.099999999999994
+  },
+  {
+   "i": 10,
+   "start": 54.16,
+   "sprech_ende": 58.48,
+   "words": [
+    {
+     "w": "Denn",
+     "start": 54.16,
+     "ende": 54.8
+    },
+    {
+     "w": "diese",
+     "start": 54.853,
+     "ende": 55.12
+    },
+    {
+     "w": "Zahl",
+     "start": 55.2,
+     "ende": 55.52
+    },
+    {
+     "w": "wäre",
+     "start": 55.6,
+     "ende": 55.92
+    },
+    {
+     "w": "für",
+     "start": 55.96,
+     "ende": 56.08
+    },
+    {
+     "w": "jeden",
+     "start": 56.147,
+     "ende": 56.48
+    },
+    {
+     "w": "Gegner",
+     "start": 56.56,
+     "ende": 57.12
+    },
+    {
+     "w": "*Gold*",
+     "start": 57.216,
+     "ende": 57.6
+    },
+    {
+     "w": "wert.",
+     "start": 57.68,
+     "ende": 58.48
+    }
+   ],
+   "schnitt": 54.099999999999994,
+   "ende": 58.82
+  },
+  {
+   "i": 11,
+   "start": 58.88,
+   "sprech_ende": 63.28,
+   "words": [
+    {
+     "w": "Würdest",
+     "start": 58.88,
+     "ende": 59.68
+    },
+    {
+     "w": "du",
+     "start": 59.733,
+     "ende": 59.84
+    },
+    {
+     "w": "dich",
+     "start": 59.888,
+     "ende": 60.08
+    },
+    {
+     "w": "darauf",
+     "start": 60.137,
+     "ende": 60.48
+    },
+    {
+     "w": "*verlassen*?",
+     "start": 60.52,
+     "ende": 61.52
+    },
+    {
+     "w": "Ja",
+     "start": 61.68,
+     "ende": 62.0
+    },
+    {
+     "w": "oder",
+     "start": 62.08,
+     "ende": 62.4
+    },
+    {
+     "w": "nein?",
+     "start": 62.48,
+     "ende": 63.28
+    }
+   ],
+   "schnitt": 58.82,
+   "ende": 64.120816
+  }
+ ]
+}
