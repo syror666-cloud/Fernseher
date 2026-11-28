@@ -1,0 +1,627 @@
+{
+ "gesamt": 58.608979999999995,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "sprech_ende": 6.16,
+   "words": [
+    {
+     "w": "Ein",
+     "start": 0.0,
+     "ende": 0.336
+    },
+    {
+     "w": "Juwelier-Überfall",
+     "start": 0.336,
+     "ende": 2.24
+    },
+    {
+     "w": "wie",
+     "start": 2.24,
+     "ende": 2.576
+    },
+    {
+     "w": "in",
+     "start": 2.576,
+     "ende": 2.8
+    },
+    {
+     "w": "GTA",
+     "start": 2.8,
+     "ende": 3.136
+    },
+    {
+     "w": "6.",
+     "start": 3.136,
+     "ende": 3.3600000000000003
+    },
+    {
+     "w": "Was",
+     "start": 3.3600000000000003,
+     "ende": 3.696
+    },
+    {
+     "w": "kostet",
+     "start": 3.696,
+     "ende": 4.368
+    },
+    {
+     "w": "dich",
+     "start": 4.368,
+     "ende": 4.816
+    },
+    {
+     "w": "das",
+     "start": 4.816,
+     "ende": 5.152
+    },
+    {
+     "w": "in",
+     "start": 5.152,
+     "ende": 5.376
+    },
+    {
+     "w": "*echt*?",
+     "start": 5.376,
+     "ende": 6.16
+    }
+   ],
+   "schnitt": 0.0,
+   "ende": 6.287000000000001
+  },
+  {
+   "i": 1,
+   "start": 6.347,
+   "sprech_ende": 8.88,
+   "words": [
+    {
+     "w": "Im",
+     "start": 6.347,
+     "ende": 6.72
+    },
+    {
+     "w": "Spiel",
+     "start": 6.8,
+     "ende": 7.2
+    },
+    {
+     "w": "gibt's",
+     "start": 7.28,
+     "ende": 7.68
+    },
+    {
+     "w": "dafür",
+     "start": 7.733,
+     "ende": 8.0
+    },
+    {
+     "w": "ein",
+     "start": 8.04,
+     "ende": 8.16
+    },
+    {
+     "w": "paar",
+     "start": 8.192,
+     "ende": 8.32
+    },
+    {
+     "w": "*Sterne*.",
+     "start": 8.384,
+     "ende": 8.88
+    }
+   ],
+   "schnitt": 6.287000000000001,
+   "ende": 9.113
+  },
+  {
+   "i": 2,
+   "start": 9.173,
+   "sprech_ende": 14.16,
+   "words": [
+    {
+     "w": "In",
+     "start": 9.173,
+     "ende": 9.399681818181818
+    },
+    {
+     "w": "Deutschland",
+     "start": 9.399681818181818,
+     "ende": 10.646431818181819
+    },
+    {
+     "w": "ist",
+     "start": 10.646431818181819,
+     "ende": 10.986454545454546
+    },
+    {
+     "w": "das",
+     "start": 10.986454545454546,
+     "ende": 11.326477272727272
+    },
+    {
+     "w": "schwerer",
+     "start": 11.326477272727272,
+     "ende": 12.233204545454546
+    },
+    {
+     "w": "Raub.",
+     "start": 12.233204545454546,
+     "ende": 12.799909090909091
+    },
+    {
+     "w": "Paragraf",
+     "start": 12.799909090909091,
+     "ende": 13.706636363636363
+    },
+    {
+     "w": "250.",
+     "start": 13.706636363636363,
+     "ende": 14.16
+    }
+   ],
+   "schnitt": 9.113,
+   "ende": 14.324
+  },
+  {
+   "i": 3,
+   "start": 14.384,
+   "sprech_ende": 19.52,
+   "words": [
+    {
+     "w": "Hast",
+     "start": 14.384,
+     "ende": 15.28
+    },
+    {
+     "w": "du",
+     "start": 15.307,
+     "ende": 15.36
+    },
+    {
+     "w": "eine",
+     "start": 15.408,
+     "ende": 15.6
+    },
+    {
+     "w": "Waffe",
+     "start": 15.64,
+     "ende": 15.92
+    },
+    {
+     "w": "nur",
+     "start": 15.98,
+     "ende": 16.16
+    },
+    {
+     "w": "dabei:",
+     "start": 16.24,
+     "ende": 17.04
+    },
+    {
+     "w": "mindestens",
+     "start": 17.14,
+     "ende": 17.92
+    },
+    {
+     "w": "drei",
+     "start": 18.0,
+     "ende": 18.32
+    },
+    {
+     "w": "Jahre",
+     "start": 18.387,
+     "ende": 18.72
+    },
+    {
+     "w": "*Gefängnis*.",
+     "start": 18.78,
+     "ende": 19.52
+    }
+   ],
+   "schnitt": 14.324,
+   "ende": 19.68
+  },
+  {
+   "i": 4,
+   "start": 19.74,
+   "sprech_ende": 23.44,
+   "words": [
+    {
+     "w": "Benutzt",
+     "start": 19.74,
+     "ende": 20.64
+    },
+    {
+     "w": "du",
+     "start": 20.667,
+     "ende": 20.72
+    },
+    {
+     "w": "sie:",
+     "start": 20.8,
+     "ende": 21.12
+    },
+    {
+     "w": "mindestens",
+     "start": 21.32,
+     "ende": 22.4
+    },
+    {
+     "w": "fünf",
+     "start": 22.48,
+     "ende": 22.8
+    },
+    {
+     "w": "*Jahre*.",
+     "start": 22.88,
+     "ende": 23.44
+    }
+   ],
+   "schnitt": 19.68,
+   "ende": 23.551000000000002
+  },
+  {
+   "i": 5,
+   "start": 23.611,
+   "sprech_ende": 28.48,
+   "words": [
+    {
+     "w": "Selbst",
+     "start": 23.611,
+     "ende": 24.64
+    },
+    {
+     "w": "mit",
+     "start": 24.68,
+     "ende": 24.8
+    },
+    {
+     "w": "einer",
+     "start": 24.853,
+     "ende": 25.12
+    },
+    {
+     "w": "ungeladenen",
+     "start": 25.173,
+     "ende": 25.84
+    },
+    {
+     "w": "Pistole:",
+     "start": 25.92,
+     "ende": 27.04
+    },
+    {
+     "w": "mindestens",
+     "start": 27.14,
+     "ende": 27.92
+    },
+    {
+     "w": "*drei*.",
+     "start": 28.016,
+     "ende": 28.48
+    }
+   ],
+   "schnitt": 23.551000000000002,
+   "ende": 28.644000000000002
+  },
+  {
+   "i": 6,
+   "start": 28.704,
+   "sprech_ende": 32.8,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 28.704,
+     "ende": 29.6
+    },
+    {
+     "w": "die",
+     "start": 29.64,
+     "ende": 29.76
+    },
+    {
+     "w": "Flucht.",
+     "start": 29.84,
+     "ende": 30.4
+    },
+    {
+     "w": "Vollgas",
+     "start": 30.592,
+     "ende": 31.76
+    },
+    {
+     "w": "vor",
+     "start": 31.8,
+     "ende": 31.92
+    },
+    {
+     "w": "der",
+     "start": 31.94,
+     "ende": 32.0
+    },
+    {
+     "w": "*Polizei*.",
+     "start": 32.06,
+     "ende": 32.8
+    }
+   ],
+   "schnitt": 28.644000000000002,
+   "ende": 32.919999999999995
+  },
+  {
+   "i": 7,
+   "start": 32.98,
+   "sprech_ende": 37.36,
+   "words": [
+    {
+     "w": "Das",
+     "start": 32.98,
+     "ende": 33.52
+    },
+    {
+     "w": "zählt",
+     "start": 33.6,
+     "ende": 33.92
+    },
+    {
+     "w": "als",
+     "start": 33.98,
+     "ende": 34.16
+    },
+    {
+     "w": "verbotenes",
+     "start": 34.2,
+     "ende": 34.88
+    },
+    {
+     "w": "Autorennen.",
+     "start": 34.94,
+     "ende": 36.0
+    },
+    {
+     "w": "Gegen",
+     "start": 36.16,
+     "ende": 36.48
+    },
+    {
+     "w": "dich",
+     "start": 36.528,
+     "ende": 36.72
+    },
+    {
+     "w": "*selbst*.",
+     "start": 36.8,
+     "ende": 37.36
+    }
+   ],
+   "schnitt": 32.919999999999995,
+   "ende": 37.699999999999996
+  },
+  {
+   "i": 8,
+   "start": 37.76,
+   "sprech_ende": 41.64,
+   "words": [
+    {
+     "w": "Dafür",
+     "start": 37.76,
+     "ende": 38.48
+    },
+    {
+     "w": "allein:",
+     "start": 38.528,
+     "ende": 39.36
+    },
+    {
+     "w": "bis",
+     "start": 39.46,
+     "ende": 39.76
+    },
+    {
+     "w": "zu",
+     "start": 39.84,
+     "ende": 40.0
+    },
+    {
+     "w": "zwei",
+     "start": 40.096,
+     "ende": 40.48
+    },
+    {
+     "w": "*Jahre*.",
+     "start": 40.587,
+     "ende": 41.64
+    }
+   ],
+   "schnitt": 37.699999999999996,
+   "ende": 41.71
+  },
+  {
+   "i": 9,
+   "start": 41.77,
+   "sprech_ende": 47.52,
+   "words": [
+    {
+     "w": "Und",
+     "start": 41.77,
+     "ende": 42.16
+    },
+    {
+     "w": "die",
+     "start": 42.18,
+     "ende": 42.24
+    },
+    {
+     "w": "Beute?",
+     "start": 42.32,
+     "ende": 42.88
+    },
+    {
+     "w": "Wird",
+     "start": 43.16,
+     "ende": 43.6
+    },
+    {
+     "w": "eingezogen.",
+     "start": 43.664,
+     "ende": 44.56
+    },
+    {
+     "w": "Auch",
+     "start": 44.72,
+     "ende": 45.36
+    },
+    {
+     "w": "das,",
+     "start": 45.44,
+     "ende": 45.76
+    },
+    {
+     "w": "was",
+     "start": 45.8,
+     "ende": 45.92
+    },
+    {
+     "w": "du",
+     "start": 45.973,
+     "ende": 46.08
+    },
+    {
+     "w": "schon",
+     "start": 46.12,
+     "ende": 46.32
+    },
+    {
+     "w": "*ausgegeben*",
+     "start": 46.387,
+     "ende": 46.96
+    },
+    {
+     "w": "hast.",
+     "start": 47.04,
+     "ende": 47.52
+    }
+   ],
+   "schnitt": 41.71,
+   "ende": 47.727
+  },
+  {
+   "i": 10,
+   "start": 47.787,
+   "sprech_ende": 50.88,
+   "words": [
+    {
+     "w": "Im",
+     "start": 47.787,
+     "ende": 48.32
+    },
+    {
+     "w": "Spiel",
+     "start": 48.4,
+     "ende": 48.8
+    },
+    {
+     "w": "startest",
+     "start": 48.88,
+     "ende": 49.44
+    },
+    {
+     "w": "du",
+     "start": 49.467,
+     "ende": 49.52
+    },
+    {
+     "w": "einfach",
+     "start": 49.57,
+     "ende": 49.92
+    },
+    {
+     "w": "*neu*.",
+     "start": 50.02,
+     "ende": 50.88
+    }
+   ],
+   "schnitt": 47.727,
+   "ende": 50.98
+  },
+  {
+   "i": 11,
+   "start": 51.04,
+   "sprech_ende": 53.36,
+   "words": [
+    {
+     "w": "In",
+     "start": 51.04,
+     "ende": 51.36
+    },
+    {
+     "w": "echt",
+     "start": 51.456,
+     "ende": 51.84
+    },
+    {
+     "w": "sitzt",
+     "start": 51.98,
+     "ende": 52.48
+    },
+    {
+     "w": "du",
+     "start": 52.533,
+     "ende": 52.64
+    },
+    {
+     "w": "*Jahre*.",
+     "start": 52.747,
+     "ende": 53.36
+    }
+   ],
+   "schnitt": 50.98,
+   "ende": 53.62
+  },
+  {
+   "i": 12,
+   "start": 53.68,
+   "sprech_ende": 57.76,
+   "words": [
+    {
+     "w": "Welche",
+     "start": 53.68,
+     "ende": 54.21217391304348
+    },
+    {
+     "w": "GTA-Mission",
+     "start": 54.21217391304348,
+     "ende": 55.18782608695652
+    },
+    {
+     "w": "sollen",
+     "start": 55.18782608695652,
+     "ende": 55.72
+    },
+    {
+     "w": "wir",
+     "start": 55.72,
+     "ende": 55.98608695652174
+    },
+    {
+     "w": "als",
+     "start": 55.98608695652174,
+     "ende": 56.25217391304348
+    },
+    {
+     "w": "Nächstes",
+     "start": 56.25217391304348,
+     "ende": 56.96173913043478
+    },
+    {
+     "w": "*prüfen*?",
+     "start": 56.96173913043478,
+     "ende": 57.76
+    }
+   ],
+   "schnitt": 53.62,
+   "ende": 58.608979999999995
+  }
+ ]
+}
