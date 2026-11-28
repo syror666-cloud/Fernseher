@@ -1,0 +1,1404 @@
+{
+ "gesamt": 135.330612,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "sprech_ende": 4.08,
+   "words": [
+    {
+     "w": "Warum",
+     "start": 0.0,
+     "ende": 0.32
+    },
+    {
+     "w": "fliegen",
+     "start": 0.373,
+     "ende": 0.72
+    },
+    {
+     "w": "sechs",
+     "start": 0.773,
+     "ende": 1.12
+    },
+    {
+     "w": "Kampfjets",
+     "start": 1.168,
+     "ende": 2.0
+    },
+    {
+     "w": "im",
+     "start": 2.053,
+     "ende": 2.16
+    },
+    {
+     "w": "*Tiefflug*",
+     "start": 2.22,
+     "ende": 2.88
+    },
+    {
+     "w": "über",
+     "start": 2.944,
+     "ende": 3.2
+    },
+    {
+     "w": "einen",
+     "start": 3.24,
+     "ende": 3.44
+    },
+    {
+     "w": "Zug?",
+     "start": 3.58,
+     "ende": 4.08
+    }
+   ],
+   "schnitt": 0.0,
+   "ende": 4.78
+  },
+  {
+   "i": 1,
+   "start": 4.84,
+   "sprech_ende": 9.44,
+   "words": [
+    {
+     "w": "Einen",
+     "start": 4.84,
+     "ende": 5.76
+    },
+    {
+     "w": "Zug,",
+     "start": 5.88,
+     "ende": 6.56
+    },
+    {
+     "w": "der",
+     "start": 6.6,
+     "ende": 6.72
+    },
+    {
+     "w": "seit",
+     "start": 6.768,
+     "ende": 6.96
+    },
+    {
+     "w": "fast",
+     "start": 7.024,
+     "ende": 7.28
+    },
+    {
+     "w": "drei",
+     "start": 7.344,
+     "ende": 7.6
+    },
+    {
+     "w": "Wochen",
+     "start": 7.657,
+     "ende": 8.0
+    },
+    {
+     "w": "auf",
+     "start": 8.06,
+     "ende": 8.24
+    },
+    {
+     "w": "einer",
+     "start": 8.28,
+     "ende": 8.48
+    },
+    {
+     "w": "*Wiese*",
+     "start": 8.52,
+     "ende": 8.88
+    },
+    {
+     "w": "steht.",
+     "start": 8.96,
+     "ende": 9.44
+    }
+   ],
+   "schnitt": 4.78,
+   "ende": 9.639999999999999
+  },
+  {
+   "i": 2,
+   "start": 9.7,
+   "sprech_ende": 13.2,
+   "words": [
+    {
+     "w": "Die",
+     "start": 9.7,
+     "ende": 10.48
+    },
+    {
+     "w": "Antwort",
+     "start": 10.55,
+     "ende": 11.04
+    },
+    {
+     "w": "ist",
+     "start": 11.14,
+     "ende": 11.44
+    },
+    {
+     "w": "verrückter,",
+     "start": 11.488,
+     "ende": 12.24
+    },
+    {
+     "w": "als",
+     "start": 12.3,
+     "ende": 12.48
+    },
+    {
+     "w": "du",
+     "start": 12.507,
+     "ende": 12.56
+    },
+    {
+     "w": "denkst.",
+     "start": 12.62,
+     "ende": 13.2
+    }
+   ],
+   "schnitt": 9.639999999999999,
+   "ende": 13.82
+  },
+  {
+   "i": 3,
+   "start": 13.88,
+   "sprech_ende": 18.96,
+   "words": [
+    {
+     "w": "Drei",
+     "start": 13.88,
+     "ende": 14.72
+    },
+    {
+     "w": "Wochen",
+     "start": 14.766,
+     "ende": 15.04
+    },
+    {
+     "w": "vorher.",
+     "start": 15.14,
+     "ende": 16.16
+    },
+    {
+     "w": "Neun",
+     "start": 16.32,
+     "ende": 16.72
+    },
+    {
+     "w": "*Bewaffnete*",
+     "start": 16.78,
+     "ende": 17.52
+    },
+    {
+     "w": "ziehen",
+     "start": 17.6,
+     "ende": 17.92
+    },
+    {
+     "w": "die",
+     "start": 17.94,
+     "ende": 18.0
+    },
+    {
+     "w": "Notbremse.",
+     "start": 18.08,
+     "ende": 18.96
+    }
+   ],
+   "schnitt": 13.82,
+   "ende": 19.060000000000002
+  },
+  {
+   "i": 4,
+   "start": 19.12,
+   "sprech_ende": 22.24,
+   "words": [
+    {
+     "w": "Über",
+     "start": 19.12,
+     "ende": 19.76
+    },
+    {
+     "w": "fünfzig",
+     "start": 19.84,
+     "ende": 20.4
+    },
+    {
+     "w": "Fahrgäste",
+     "start": 20.46,
+     "ende": 21.12
+    },
+    {
+     "w": "sind",
+     "start": 21.152,
+     "ende": 21.28
+    },
+    {
+     "w": "jetzt",
+     "start": 21.32,
+     "ende": 21.52
+    },
+    {
+     "w": "*Geiseln*.",
+     "start": 21.6,
+     "ende": 22.24
+    }
+   ],
+   "schnitt": 19.060000000000002,
+   "ende": 22.360000000000003
+  },
+  {
+   "i": 5,
+   "start": 22.42,
+   "sprech_ende": 25.44,
+   "words": [
+    {
+     "w": "Die",
+     "start": 22.42,
+     "ende": 22.96
+    },
+    {
+     "w": "Fenster",
+     "start": 23.02,
+     "ende": 23.52
+    },
+    {
+     "w": "werden",
+     "start": 23.566,
+     "ende": 23.84
+    },
+    {
+     "w": "mit",
+     "start": 23.88,
+     "ende": 24.0
+    },
+    {
+     "w": "*Zeitungen*",
+     "start": 24.08,
+     "ende": 24.64
+    },
+    {
+     "w": "zugeklebt.",
+     "start": 24.68,
+     "ende": 25.44
+    }
+   ],
+   "schnitt": 22.360000000000003,
+   "ende": 25.580000000000002
+  },
+  {
+   "i": 6,
+   "start": 25.64,
+   "sprech_ende": 29.6,
+   "words": [
+    {
+     "w": "Von",
+     "start": 25.64,
+     "ende": 26.24
+    },
+    {
+     "w": "draußen",
+     "start": 26.3,
+     "ende": 26.8
+    },
+    {
+     "w": "sieht",
+     "start": 26.853,
+     "ende": 27.12
+    },
+    {
+     "w": "niemand,",
+     "start": 27.173,
+     "ende": 28.0
+    },
+    {
+     "w": "wer",
+     "start": 28.1,
+     "ende": 28.4
+    },
+    {
+     "w": "wo",
+     "start": 28.56,
+     "ende": 28.88
+    },
+    {
+     "w": "sitzt.",
+     "start": 28.96,
+     "ende": 29.6
+    }
+   ],
+   "schnitt": 25.580000000000002,
+   "ende": 29.82
+  },
+  {
+   "i": 7,
+   "start": 29.88,
+   "sprech_ende": 33.92,
+   "words": [
+    {
+     "w": "Und",
+     "start": 29.88,
+     "ende": 30.72
+    },
+    {
+     "w": "das",
+     "start": 30.8,
+     "ende": 31.04
+    },
+    {
+     "w": "ist",
+     "start": 31.12,
+     "ende": 31.36
+    },
+    {
+     "w": "nicht",
+     "start": 31.4,
+     "ende": 31.6
+    },
+    {
+     "w": "mal",
+     "start": 31.64,
+     "ende": 31.76
+    },
+    {
+     "w": "das",
+     "start": 31.8,
+     "ende": 31.92
+    },
+    {
+     "w": "Seltsamste",
+     "start": 31.98,
+     "ende": 32.72
+    },
+    {
+     "w": "an",
+     "start": 32.773,
+     "ende": 32.88
+    },
+    {
+     "w": "diesem",
+     "start": 32.914,
+     "ende": 33.12
+    },
+    {
+     "w": "*Einsatz*.",
+     "start": 33.2,
+     "ende": 33.92
+    }
+   ],
+   "schnitt": 29.82,
+   "ende": 34.0
+  },
+  {
+   "i": 8,
+   "start": 34.06,
+   "sprech_ende": 41.04,
+   "words": [
+    {
+     "w": "Die",
+     "start": 34.06,
+     "ende": 34.51521739130435
+    },
+    {
+     "w": "Forderung:",
+     "start": 34.51521739130435,
+     "ende": 36.03260869565217
+    },
+    {
+     "w": "21",
+     "start": 36.03260869565217,
+     "ende": 36.33608695652174
+    },
+    {
+     "w": "Gefangene",
+     "start": 36.33608695652174,
+     "ende": 37.70173913043478
+    },
+    {
+     "w": "frei.",
+     "start": 37.70173913043478,
+     "ende": 38.460434782608694
+    },
+    {
+     "w": "Und",
+     "start": 38.460434782608694,
+     "ende": 38.915652173913045
+    },
+    {
+     "w": "ein",
+     "start": 38.915652173913045,
+     "ende": 39.37086956521739
+    },
+    {
+     "w": "*Flugzeug*.",
+     "start": 39.37086956521739,
+     "ende": 41.04
+    }
+   ],
+   "schnitt": 34.0,
+   "ende": 41.14
+  },
+  {
+   "i": 9,
+   "start": 41.2,
+   "sprech_ende": 44.48,
+   "words": [
+    {
+     "w": "Die",
+     "start": 41.2,
+     "ende": 41.68
+    },
+    {
+     "w": "Regierung",
+     "start": 41.74,
+     "ende": 42.24
+    },
+    {
+     "w": "verhandelt.",
+     "start": 42.3,
+     "ende": 43.12
+    },
+    {
+     "w": "Tag",
+     "start": 43.28,
+     "ende": 43.76
+    },
+    {
+     "w": "für",
+     "start": 43.82,
+     "ende": 44.0
+    },
+    {
+     "w": "Tag.",
+     "start": 44.1,
+     "ende": 44.48
+    }
+   ],
+   "schnitt": 41.14,
+   "ende": 44.9
+  },
+  {
+   "i": 10,
+   "start": 44.96,
+   "sprech_ende": 49.8,
+   "words": [
+    {
+     "w": "Zwei",
+     "start": 44.96,
+     "ende": 45.68
+    },
+    {
+     "w": "schwangere",
+     "start": 45.728,
+     "ende": 46.24
+    },
+    {
+     "w": "Frauen",
+     "start": 46.309,
+     "ende": 46.72
+    },
+    {
+     "w": "dürfen",
+     "start": 46.76,
+     "ende": 47.12
+    },
+    {
+     "w": "gehen.",
+     "start": 47.187,
+     "ende": 47.6
+    },
+    {
+     "w": "Alle",
+     "start": 47.728,
+     "ende": 48.24
+    },
+    {
+     "w": "anderen",
+     "start": 48.29,
+     "ende": 48.64
+    },
+    {
+     "w": "*bleiben*.",
+     "start": 48.71,
+     "ende": 49.8
+    }
+   ],
+   "schnitt": 44.9,
+   "ende": 49.86
+  },
+  {
+   "i": 11,
+   "start": 49.92,
+   "sprech_ende": 51.52,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 49.92,
+     "ende": 50.4
+    },
+    {
+     "w": "ist",
+     "start": 50.54,
+     "ende": 50.96
+    },
+    {
+     "w": "Schluss.",
+     "start": 50.992,
+     "ende": 51.52
+    }
+   ],
+   "schnitt": 49.86,
+   "ende": 51.68
+  },
+  {
+   "i": 12,
+   "start": 51.74,
+   "sprech_ende": 54.64,
+   "words": [
+    {
+     "w": "Die",
+     "start": 51.74,
+     "ende": 52.4
+    },
+    {
+     "w": "Regierung",
+     "start": 52.46,
+     "ende": 52.96
+    },
+    {
+     "w": "gibt",
+     "start": 53.008,
+     "ende": 53.2
+    },
+    {
+     "w": "den",
+     "start": 53.24,
+     "ende": 53.36
+    },
+    {
+     "w": "Befehl",
+     "start": 53.4,
+     "ende": 53.76
+    },
+    {
+     "w": "zum",
+     "start": 53.84,
+     "ende": 54.08
+    },
+    {
+     "w": "*Sturm*.",
+     "start": 54.16,
+     "ende": 54.64
+    }
+   ],
+   "schnitt": 51.68,
+   "ende": 54.82
+  },
+  {
+   "i": 13,
+   "start": 54.88,
+   "sprech_ende": 59.52,
+   "words": [
+    {
+     "w": "Du",
+     "start": 54.88,
+     "ende": 55.36
+    },
+    {
+     "w": "bist",
+     "start": 55.424,
+     "ende": 55.68
+    },
+    {
+     "w": "bei",
+     "start": 55.72,
+     "ende": 55.84
+    },
+    {
+     "w": "den",
+     "start": 55.86,
+     "ende": 55.92
+    },
+    {
+     "w": "*Mariniers*.",
+     "start": 56.0,
+     "ende": 57.24
+    },
+    {
+     "w": "Und",
+     "start": 57.35,
+     "ende": 57.68
+    },
+    {
+     "w": "du",
+     "start": 57.867,
+     "ende": 58.24
+    },
+    {
+     "w": "liegst",
+     "start": 58.32,
+     "ende": 58.72
+    },
+    {
+     "w": "im",
+     "start": 58.773,
+     "ende": 58.88
+    },
+    {
+     "w": "Gras.",
+     "start": 58.96,
+     "ende": 59.52
+    }
+   ],
+   "schnitt": 54.82,
+   "ende": 59.72
+  },
+  {
+   "i": 14,
+   "start": 59.78,
+   "sprech_ende": 64.16,
+   "words": [
+    {
+     "w": "Vor",
+     "start": 59.78,
+     "ende": 60.56
+    },
+    {
+     "w": "dir:",
+     "start": 60.64,
+     "ende": 60.96
+    },
+    {
+     "w": "nur",
+     "start": 61.1,
+     "ende": 61.52
+    },
+    {
+     "w": "offenes",
+     "start": 61.6,
+     "ende": 62.16
+    },
+    {
+     "w": "Feld.",
+     "start": 62.24,
+     "ende": 62.64
+    },
+    {
+     "w": "Keine",
+     "start": 62.907,
+     "ende": 63.6
+    },
+    {
+     "w": "*Deckung*.",
+     "start": 63.648,
+     "ende": 64.16
+    }
+   ],
+   "schnitt": 59.72,
+   "ende": 64.42
+  },
+  {
+   "i": 15,
+   "start": 64.48,
+   "sprech_ende": 68.08,
+   "words": [
+    {
+     "w": "Sehen",
+     "start": 64.48,
+     "ende": 65.2
+    },
+    {
+     "w": "sie",
+     "start": 65.24,
+     "ende": 65.36
+    },
+    {
+     "w": "euch",
+     "start": 65.408,
+     "ende": 65.6
+    },
+    {
+     "w": "kommen,",
+     "start": 65.669,
+     "ende": 66.36
+    },
+    {
+     "w": "sterben",
+     "start": 66.416,
+     "ende": 66.88
+    },
+    {
+     "w": "*Geiseln*.",
+     "start": 66.933,
+     "ende": 68.08
+    }
+   ],
+   "schnitt": 64.42,
+   "ende": 68.16
+  },
+  {
+   "i": 16,
+   "start": 68.22,
+   "sprech_ende": 71.36,
+   "words": [
+    {
+     "w": "Und",
+     "start": 68.22,
+     "ende": 68.64
+    },
+    {
+     "w": "dann",
+     "start": 68.72,
+     "ende": 69.04
+    },
+    {
+     "w": "sagt",
+     "start": 69.136,
+     "ende": 69.52
+    },
+    {
+     "w": "dein",
+     "start": 69.552,
+     "ende": 69.68
+    },
+    {
+     "w": "Chef",
+     "start": 69.76,
+     "ende": 70.08
+    },
+    {
+     "w": "etwas",
+     "start": 70.133,
+     "ende": 70.4
+    },
+    {
+     "w": "Seltsames.",
+     "start": 70.46,
+     "ende": 71.36
+    }
+   ],
+   "schnitt": 68.16,
+   "ende": 71.74
+  },
+  {
+   "i": 17,
+   "start": 71.8,
+   "sprech_ende": 74.64,
+   "words": [
+    {
+     "w": "„Wenn",
+     "start": 71.8,
+     "ende": 72.4
+    },
+    {
+     "w": "die",
+     "start": 72.42,
+     "ende": 72.48
+    },
+    {
+     "w": "*Jets*",
+     "start": 72.56,
+     "ende": 72.88
+    },
+    {
+     "w": "kommen,",
+     "start": 72.949,
+     "ende": 73.76
+    },
+    {
+     "w": "lauft",
+     "start": 73.84,
+     "ende": 74.24
+    },
+    {
+     "w": "ihr.“",
+     "start": 74.32,
+     "ende": 74.64
+    }
+   ],
+   "schnitt": 71.74,
+   "ende": 74.88
+  },
+  {
+   "i": 18,
+   "start": 74.94,
+   "sprech_ende": 78.88,
+   "words": [
+    {
+     "w": "Welche",
+     "start": 74.94,
+     "ende": 76.0
+    },
+    {
+     "w": "Jets?",
+     "start": 76.128,
+     "ende": 77.12
+    },
+    {
+     "w": "Das",
+     "start": 77.24,
+     "ende": 77.6
+    },
+    {
+     "w": "hier",
+     "start": 77.632,
+     "ende": 77.76
+    },
+    {
+     "w": "ist",
+     "start": 77.82,
+     "ende": 78.0
+    },
+    {
+     "w": "kein",
+     "start": 78.048,
+     "ende": 78.24
+    },
+    {
+     "w": "*Krieg*.",
+     "start": 78.32,
+     "ende": 78.88
+    }
+   ],
+   "schnitt": 74.88,
+   "ende": 79.53999999999999
+  },
+  {
+   "i": 19,
+   "start": 79.6,
+   "sprech_ende": 86.08,
+   "words": [
+    {
+     "w": "Vier",
+     "start": 79.6,
+     "ende": 80.4
+    },
+    {
+     "w": "Uhr",
+     "start": 80.5,
+     "ende": 80.8
+    },
+    {
+     "w": "vierundfünfzig.",
+     "start": 80.88,
+     "ende": 82.08
+    },
+    {
+     "w": "Scharfschützen",
+     "start": 82.44,
+     "ende": 83.52
+    },
+    {
+     "w": "feuern",
+     "start": 83.6,
+     "ende": 84.0
+    },
+    {
+     "w": "auf",
+     "start": 84.04,
+     "ende": 84.16
+    },
+    {
+     "w": "die",
+     "start": 84.18,
+     "ende": 84.24
+    },
+    {
+     "w": "Abteile",
+     "start": 84.32,
+     "ende": 84.8
+    },
+    {
+     "w": "der",
+     "start": 84.84,
+     "ende": 84.96
+    },
+    {
+     "w": "*Kaper*.",
+     "start": 85.04,
+     "ende": 86.08
+    }
+   ],
+   "schnitt": 79.53999999999999,
+   "ende": 86.16
+  },
+  {
+   "i": 20,
+   "start": 86.22,
+   "sprech_ende": 90.88,
+   "words": [
+    {
+     "w": "Sekunden",
+     "start": 86.22,
+     "ende": 86.96
+    },
+    {
+     "w": "später:",
+     "start": 87.04,
+     "ende": 87.6
+    },
+    {
+     "w": "das",
+     "start": 87.78,
+     "ende": 88.32
+    },
+    {
+     "w": "lauteste",
+     "start": 88.416,
+     "ende": 89.04
+    },
+    {
+     "w": "Geräusch",
+     "start": 89.1,
+     "ende": 89.68
+    },
+    {
+     "w": "deines",
+     "start": 89.76,
+     "ende": 90.16
+    },
+    {
+     "w": "*Lebens*.",
+     "start": 90.251,
+     "ende": 90.88
+    }
+   ],
+   "schnitt": 86.16,
+   "ende": 91.167
+  },
+  {
+   "i": 21,
+   "start": 91.227,
+   "sprech_ende": 95.36,
+   "words": [
+    {
+     "w": "Sechs",
+     "start": 91.227,
+     "ende": 92.08
+    },
+    {
+     "w": "Starfighter.",
+     "start": 92.192,
+     "ende": 93.12
+    },
+    {
+     "w": "Direkt",
+     "start": 93.264,
+     "ende": 94.16
+    },
+    {
+     "w": "über",
+     "start": 94.24,
+     "ende": 94.56
+    },
+    {
+     "w": "dem",
+     "start": 94.6,
+     "ende": 94.72
+    },
+    {
+     "w": "*Zug*.",
+     "start": 94.84,
+     "ende": 95.36
+    }
+   ],
+   "schnitt": 91.167,
+   "ende": 95.64699999999999
+  },
+  {
+   "i": 22,
+   "start": 95.707,
+   "sprech_ende": 97.56,
+   "words": [
+    {
+     "w": "Du",
+     "start": 95.707,
+     "ende": 96.4
+    },
+    {
+     "w": "*rennst*.",
+     "start": 96.46,
+     "ende": 97.56
+    }
+   ],
+   "schnitt": 95.64699999999999,
+   "ende": 97.673
+  },
+  {
+   "i": 23,
+   "start": 97.733,
+   "sprech_ende": 100.96,
+   "words": [
+    {
+     "w": "An",
+     "start": 97.733,
+     "ende": 98.08
+    },
+    {
+     "w": "fünf",
+     "start": 98.14,
+     "ende": 98.4
+    },
+    {
+     "w": "Stellen",
+     "start": 98.48,
+     "ende": 98.88
+    },
+    {
+     "w": "gleichzeitig:",
+     "start": 98.937,
+     "ende": 100.0
+    },
+    {
+     "w": "*rein*.",
+     "start": 100.176,
+     "ende": 100.96
+    }
+   ],
+   "schnitt": 97.673,
+   "ende": 101.124
+  },
+  {
+   "i": 24,
+   "start": 101.184,
+   "sprech_ende": 106.48,
+   "words": [
+    {
+     "w": "Über",
+     "start": 101.184,
+     "ende": 102.08
+    },
+    {
+     "w": "dir",
+     "start": 102.16,
+     "ende": 102.4
+    },
+    {
+     "w": "drehen",
+     "start": 102.48,
+     "ende": 102.8
+    },
+    {
+     "w": "die",
+     "start": 102.82,
+     "ende": 102.88
+    },
+    {
+     "w": "Jets",
+     "start": 102.96,
+     "ende": 103.28
+    },
+    {
+     "w": "ab.",
+     "start": 103.387,
+     "ende": 103.68
+    },
+    {
+     "w": "Und",
+     "start": 103.86,
+     "ende": 104.4
+    },
+    {
+     "w": "du",
+     "start": 104.453,
+     "ende": 104.56
+    },
+    {
+     "w": "verstehst",
+     "start": 104.613,
+     "ende": 105.12
+    },
+    {
+     "w": "immer",
+     "start": 105.173,
+     "ende": 105.44
+    },
+    {
+     "w": "noch",
+     "start": 105.488,
+     "ende": 105.68
+    },
+    {
+     "w": "nicht,",
+     "start": 105.72,
+     "ende": 106.0
+    },
+    {
+     "w": "*warum*.",
+     "start": 106.04,
+     "ende": 106.48
+    }
+   ],
+   "schnitt": 101.124,
+   "ende": 106.98
+  },
+  {
+   "i": 25,
+   "start": 107.04,
+   "sprech_ende": 110.56,
+   "words": [
+    {
+     "w": "Drei",
+     "start": 107.04,
+     "ende": 107.76
+    },
+    {
+     "w": "Minuten.",
+     "start": 107.83,
+     "ende": 108.4
+    },
+    {
+     "w": "Dann",
+     "start": 108.576,
+     "ende": 109.28
+    },
+    {
+     "w": "ist",
+     "start": 109.4,
+     "ende": 109.76
+    },
+    {
+     "w": "es",
+     "start": 109.813,
+     "ende": 109.92
+    },
+    {
+     "w": "*vorbei*.",
+     "start": 109.98,
+     "ende": 110.56
+    }
+   ],
+   "schnitt": 106.98,
+   "ende": 110.873
+  },
+  {
+   "i": 26,
+   "start": 110.933,
+   "sprech_ende": 118.8,
+   "words": [
+    {
+     "w": "49",
+     "start": 110.933,
+     "ende": 111.21907272727273
+    },
+    {
+     "w": "Geiseln",
+     "start": 111.21907272727273,
+     "ende": 112.22032727272727
+    },
+    {
+     "w": "kommen",
+     "start": 112.22032727272727,
+     "ende": 113.07854545454546
+    },
+    {
+     "w": "frei.",
+     "start": 113.07854545454546,
+     "ende": 113.79372727272728
+    },
+    {
+     "w": "Zwei",
+     "start": 113.79372727272728,
+     "ende": 114.36587272727273
+    },
+    {
+     "w": "*sterben*.",
+     "start": 114.36587272727273,
+     "ende": 115.79623636363637
+    },
+    {
+     "w": "Und",
+     "start": 115.79623636363637,
+     "ende": 116.22534545454545
+    },
+    {
+     "w": "sechs",
+     "start": 116.22534545454545,
+     "ende": 116.94052727272727
+    },
+    {
+     "w": "der",
+     "start": 116.94052727272727,
+     "ende": 117.36963636363636
+    },
+    {
+     "w": "neun",
+     "start": 117.36963636363636,
+     "ende": 117.94178181818182
+    },
+    {
+     "w": "Kaper.",
+     "start": 117.94178181818182,
+     "ende": 118.8
+    }
+   ],
+   "schnitt": 110.873,
+   "ende": 119.0
+  },
+  {
+   "i": 27,
+   "start": 119.06,
+   "sprech_ende": 124.28,
+   "words": [
+    {
+     "w": "Und",
+     "start": 119.06,
+     "ende": 119.84
+    },
+    {
+     "w": "die",
+     "start": 119.88,
+     "ende": 120.0
+    },
+    {
+     "w": "Jets?",
+     "start": 120.112,
+     "ende": 121.0
+    },
+    {
+     "w": "Haben",
+     "start": 121.11,
+     "ende": 121.6
+    },
+    {
+     "w": "keinen",
+     "start": 121.68,
+     "ende": 122.16
+    },
+    {
+     "w": "einzigen",
+     "start": 122.24,
+     "ende": 122.8
+    },
+    {
+     "w": "Schuss",
+     "start": 122.84,
+     "ende": 123.12
+    },
+    {
+     "w": "abgegeben.",
+     "start": 123.2,
+     "ende": 124.28
+    }
+   ],
+   "schnitt": 119.0,
+   "ende": 124.33
+  },
+  {
+   "i": 28,
+   "start": 124.39,
+   "sprech_ende": 127.8,
+   "words": [
+    {
+     "w": "Ihr",
+     "start": 124.39,
+     "ende": 124.72
+    },
+    {
+     "w": "Auftrag",
+     "start": 124.8,
+     "ende": 125.36
+    },
+    {
+     "w": "war",
+     "start": 125.42,
+     "ende": 125.6
+    },
+    {
+     "w": "nur:",
+     "start": 125.7,
+     "ende": 126.0
+    },
+    {
+     "w": "*Lärm*.",
+     "start": 126.4,
+     "ende": 127.8
+    }
+   ],
+   "schnitt": 124.33,
+   "ende": 127.94
+  },
+  {
+   "i": 29,
+   "start": 128.0,
+   "sprech_ende": 131.92,
+   "words": [
+    {
+     "w": "So",
+     "start": 128.0,
+     "ende": 128.4
+    },
+    {
+     "w": "laut,",
+     "start": 128.496,
+     "ende": 128.96
+    },
+    {
+     "w": "dass",
+     "start": 129.04,
+     "ende": 129.36
+    },
+    {
+     "w": "im",
+     "start": 129.413,
+     "ende": 129.52
+    },
+    {
+     "w": "Zug",
+     "start": 129.68,
+     "ende": 130.16
+    },
+    {
+     "w": "niemand",
+     "start": 130.24,
+     "ende": 130.8
+    },
+    {
+     "w": "aufs",
+     "start": 130.86,
+     "ende": 131.2
+    },
+    {
+     "w": "*Feld*",
+     "start": 131.232,
+     "ende": 131.36
+    },
+    {
+     "w": "schaut.",
+     "start": 131.4,
+     "ende": 131.92
+    }
+   ],
+   "schnitt": 127.94,
+   "ende": 132.18
+  },
+  {
+   "i": 30,
+   "start": 132.24,
+   "sprech_ende": 134.48,
+   "words": [
+    {
+     "w": "Sondern",
+     "start": 132.24,
+     "ende": 133.04
+    },
+    {
+     "w": "nach",
+     "start": 133.2,
+     "ende": 133.84
+    },
+    {
+     "w": "*oben*.",
+     "start": 133.952,
+     "ende": 134.48
+    }
+   ],
+   "schnitt": 132.18,
+   "ende": 135.330612
+  }
+ ]
+}

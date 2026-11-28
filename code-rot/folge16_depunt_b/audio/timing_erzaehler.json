@@ -1,0 +1,1495 @@
+{
+ "gesamt": 151.63102,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "sprech_ende": 3.52,
+   "words": [
+    {
+     "w": "Du",
+     "start": 0.0,
+     "ende": 0.08
+    },
+    {
+     "w": "liegst",
+     "start": 0.12,
+     "ende": 0.48
+    },
+    {
+     "w": "im",
+     "start": 0.533,
+     "ende": 0.64
+    },
+    {
+     "w": "nassen",
+     "start": 0.68,
+     "ende": 1.04
+    },
+    {
+     "w": "Gras.",
+     "start": 1.12,
+     "ende": 2.2
+    },
+    {
+     "w": "Seit",
+     "start": 2.304,
+     "ende": 2.72
+    },
+    {
+     "w": "*Stunden*.",
+     "start": 2.8,
+     "ende": 3.52
+    }
+   ],
+   "schnitt": 0.0,
+   "ende": 3.78
+  },
+  {
+   "i": 1,
+   "start": 3.84,
+   "sprech_ende": 8.32,
+   "words": [
+    {
+     "w": "Vor",
+     "start": 3.84,
+     "ende": 4.8
+    },
+    {
+     "w": "dir",
+     "start": 4.84,
+     "ende": 4.96
+    },
+    {
+     "w": "steht",
+     "start": 5.013,
+     "ende": 5.28
+    },
+    {
+     "w": "ein",
+     "start": 5.32,
+     "ende": 5.44
+    },
+    {
+     "w": "Zug.",
+     "start": 5.58,
+     "ende": 6.48
+    },
+    {
+     "w": "Seit",
+     "start": 6.576,
+     "ende": 6.96
+    },
+    {
+     "w": "zwanzig",
+     "start": 7.04,
+     "ende": 7.68
+    },
+    {
+     "w": "*Tagen*.",
+     "start": 7.76,
+     "ende": 8.32
+    }
+   ],
+   "schnitt": 3.78,
+   "ende": 8.559999999999999
+  },
+  {
+   "i": 2,
+   "start": 8.62,
+   "sprech_ende": 14.16,
+   "words": [
+    {
+     "w": "Darin:",
+     "start": 8.62,
+     "ende": 9.84
+    },
+    {
+     "w": "über",
+     "start": 10.016,
+     "ende": 10.72
+    },
+    {
+     "w": "fünfzig",
+     "start": 10.78,
+     "ende": 11.28
+    },
+    {
+     "w": "Geiseln.",
+     "start": 11.387,
+     "ende": 12.001
+    },
+    {
+     "w": "Und",
+     "start": 12.22,
+     "ende": 12.88
+    },
+    {
+     "w": "neun",
+     "start": 12.96,
+     "ende": 13.28
+    },
+    {
+     "w": "*Bewaffnete*.",
+     "start": 13.36,
+     "ende": 14.16
+    }
+   ],
+   "schnitt": 8.559999999999999,
+   "ende": 14.54
+  },
+  {
+   "i": 3,
+   "start": 14.6,
+   "sprech_ende": 20.56,
+   "words": [
+    {
+     "w": "Kurz",
+     "start": 14.6,
+     "ende": 16.0
+    },
+    {
+     "w": "vor",
+     "start": 16.04,
+     "ende": 16.16
+    },
+    {
+     "w": "fünf",
+     "start": 16.26,
+     "ende": 16.72
+    },
+    {
+     "w": "ist",
+     "start": 16.78,
+     "ende": 16.96
+    },
+    {
+     "w": "die",
+     "start": 17.0,
+     "ende": 17.12
+    },
+    {
+     "w": "Nacht",
+     "start": 17.173,
+     "ende": 17.44
+    },
+    {
+     "w": "am",
+     "start": 17.493,
+     "ende": 17.6
+    },
+    {
+     "w": "kältesten.",
+     "start": 17.68,
+     "ende": 18.56
+    },
+    {
+     "w": "Deine",
+     "start": 18.853,
+     "ende": 19.52
+    },
+    {
+     "w": "Hände",
+     "start": 19.56,
+     "ende": 19.84
+    },
+    {
+     "w": "*zittern*.",
+     "start": 19.92,
+     "ende": 20.56
+    }
+   ],
+   "schnitt": 14.54,
+   "ende": 20.720000000000002
+  },
+  {
+   "i": 4,
+   "start": 20.78,
+   "sprech_ende": 23.92,
+   "words": [
+    {
+     "w": "Neben",
+     "start": 20.78,
+     "ende": 21.52
+    },
+    {
+     "w": "dir",
+     "start": 21.58,
+     "ende": 21.76
+    },
+    {
+     "w": "liegt",
+     "start": 21.813,
+     "ende": 22.08
+    },
+    {
+     "w": "Jan.",
+     "start": 22.18,
+     "ende": 22.56
+    },
+    {
+     "w": "Er",
+     "start": 22.8,
+     "ende": 23.28
+    },
+    {
+     "w": "flüstert:",
+     "start": 23.333,
+     "ende": 23.92
+    }
+   ],
+   "schnitt": 20.720000000000002,
+   "ende": 24.3
+  },
+  {
+   "i": 5,
+   "start": 24.36,
+   "sprech_ende": 27.68,
+   "words": [
+    {
+     "w": "„Die",
+     "start": 24.36,
+     "ende": 24.88
+    },
+    {
+     "w": "Fenster",
+     "start": 24.96,
+     "ende": 25.44
+    },
+    {
+     "w": "sind",
+     "start": 25.472,
+     "ende": 25.6
+    },
+    {
+     "w": "zugeklebt.",
+     "start": 25.64,
+     "ende": 26.48
+    },
+    {
+     "w": "Mit",
+     "start": 26.58,
+     "ende": 26.88
+    },
+    {
+     "w": "*Zeitungen*.“",
+     "start": 26.96,
+     "ende": 27.68
+    }
+   ],
+   "schnitt": 24.3,
+   "ende": 28.060000000000002
+  },
+  {
+   "i": 6,
+   "start": 28.12,
+   "sprech_ende": 30.72,
+   "words": [
+    {
+     "w": "„Wir",
+     "start": 28.12,
+     "ende": 28.72
+    },
+    {
+     "w": "sehen",
+     "start": 28.76,
+     "ende": 28.96
+    },
+    {
+     "w": "nicht,",
+     "start": 29.027,
+     "ende": 29.44
+    },
+    {
+     "w": "wer",
+     "start": 29.5,
+     "ende": 29.68
+    },
+    {
+     "w": "wo",
+     "start": 29.787,
+     "ende": 30.0
+    },
+    {
+     "w": "*sitzt*.“",
+     "start": 30.08,
+     "ende": 30.72
+    }
+   ],
+   "schnitt": 28.060000000000002,
+   "ende": 31.087
+  },
+  {
+   "i": 7,
+   "start": 31.147,
+   "sprech_ende": 36.04,
+   "words": [
+    {
+     "w": "Dein",
+     "start": 31.147,
+     "ende": 32.08
+    },
+    {
+     "w": "Gruppenführer",
+     "start": 32.133,
+     "ende": 32.88
+    },
+    {
+     "w": "kriecht",
+     "start": 32.92,
+     "ende": 33.2
+    },
+    {
+     "w": "heran.",
+     "start": 33.26,
+     "ende": 33.76
+    },
+    {
+     "w": "Drei",
+     "start": 34.2,
+     "ende": 34.88
+    },
+    {
+     "w": "*Regeln*.",
+     "start": 34.96,
+     "ende": 36.04
+    }
+   ],
+   "schnitt": 31.087,
+   "ende": 36.153
+  },
+  {
+   "i": 8,
+   "start": 36.213,
+   "sprech_ende": 38.76,
+   "words": [
+    {
+     "w": "Keiner",
+     "start": 36.213,
+     "ende": 36.8
+    },
+    {
+     "w": "bewegt",
+     "start": 36.84,
+     "ende": 37.12
+    },
+    {
+     "w": "sich",
+     "start": 37.168,
+     "ende": 37.36
+    },
+    {
+     "w": "vor",
+     "start": 37.42,
+     "ende": 37.6
+    },
+    {
+     "w": "dem",
+     "start": 37.64,
+     "ende": 37.76
+    },
+    {
+     "w": "*Signal*.",
+     "start": 37.84,
+     "ende": 38.76
+    }
+   ],
+   "schnitt": 36.153,
+   "ende": 38.809999999999995
+  },
+  {
+   "i": 9,
+   "start": 38.87,
+   "sprech_ende": 42.2,
+   "words": [
+    {
+     "w": "Wer",
+     "start": 38.87,
+     "ende": 39.2
+    },
+    {
+     "w": "sich",
+     "start": 39.248,
+     "ende": 39.44
+    },
+    {
+     "w": "ergibt,",
+     "start": 39.5,
+     "ende": 40.24
+    },
+    {
+     "w": "wird",
+     "start": 40.304,
+     "ende": 40.56
+    },
+    {
+     "w": "nicht",
+     "start": 40.613,
+     "ende": 40.88
+    },
+    {
+     "w": "*beschossen*.",
+     "start": 40.933,
+     "ende": 42.2
+    }
+   ],
+   "schnitt": 38.809999999999995,
+   "ende": 42.339999999999996
+  },
+  {
+   "i": 10,
+   "start": 42.4,
+   "sprech_ende": 44.88,
+   "words": [
+    {
+     "w": "In",
+     "start": 42.4,
+     "ende": 42.8
+    },
+    {
+     "w": "drei",
+     "start": 42.864,
+     "ende": 43.12
+    },
+    {
+     "w": "Minuten",
+     "start": 43.2,
+     "ende": 43.76
+    },
+    {
+     "w": "ist",
+     "start": 43.86,
+     "ende": 44.16
+    },
+    {
+     "w": "es",
+     "start": 44.213,
+     "ende": 44.32
+    },
+    {
+     "w": "*vorbei*.",
+     "start": 44.38,
+     "ende": 44.88
+    }
+   ],
+   "schnitt": 42.339999999999996,
+   "ende": 45.199999999999996
+  },
+  {
+   "i": 11,
+   "start": 45.26,
+   "sprech_ende": 49.44,
+   "words": [
+    {
+     "w": "Welches",
+     "start": 45.26,
+     "ende": 46.64
+    },
+    {
+     "w": "Signal?",
+     "start": 46.731,
+     "ende": 47.88
+    },
+    {
+     "w": "Das",
+     "start": 48.03,
+     "ende": 48.48
+    },
+    {
+     "w": "sagt",
+     "start": 48.544,
+     "ende": 48.8
+    },
+    {
+     "w": "er",
+     "start": 48.853,
+     "ende": 48.96
+    },
+    {
+     "w": "*nicht*.",
+     "start": 49.013,
+     "ende": 49.44
+    }
+   ],
+   "schnitt": 45.199999999999996,
+   "ende": 49.599999999999994
+  },
+  {
+   "i": 12,
+   "start": 49.66,
+   "sprech_ende": 52.8,
+   "words": [
+    {
+     "w": "Jan",
+     "start": 49.66,
+     "ende": 50.32
+    },
+    {
+     "w": "flüstert:",
+     "start": 50.373,
+     "ende": 50.96
+    },
+    {
+     "w": "„Und",
+     "start": 51.28,
+     "ende": 51.76
+    },
+    {
+     "w": "wenn",
+     "start": 51.808,
+     "ende": 52.0
+    },
+    {
+     "w": "sie",
+     "start": 52.04,
+     "ende": 52.16
+    },
+    {
+     "w": "uns",
+     "start": 52.22,
+     "ende": 52.4
+    },
+    {
+     "w": "*sehen*?“",
+     "start": 52.453,
+     "ende": 52.8
+    }
+   ],
+   "schnitt": 49.599999999999994,
+   "ende": 53.166999999999994
+  },
+  {
+   "i": 13,
+   "start": 53.227,
+   "sprech_ende": 55.64,
+   "words": [
+    {
+     "w": "Keiner",
+     "start": 53.227,
+     "ende": 54.32
+    },
+    {
+     "w": "antwortet.",
+     "start": 54.38,
+     "ende": 55.64
+    }
+   ],
+   "schnitt": 53.166999999999994,
+   "ende": 55.78
+  },
+  {
+   "i": 14,
+   "start": 55.84,
+   "sprech_ende": 60.0,
+   "words": [
+    {
+     "w": "Im",
+     "start": 55.84,
+     "ende": 56.24
+    },
+    {
+     "w": "Zug",
+     "start": 56.36,
+     "ende": 56.72
+    },
+    {
+     "w": "geht",
+     "start": 56.768,
+     "ende": 56.96
+    },
+    {
+     "w": "ein",
+     "start": 57.0,
+     "ende": 57.12
+    },
+    {
+     "w": "Licht",
+     "start": 57.173,
+     "ende": 57.44
+    },
+    {
+     "w": "an.",
+     "start": 57.547,
+     "ende": 57.84
+    },
+    {
+     "w": "Und",
+     "start": 58.04,
+     "ende": 58.64
+    },
+    {
+     "w": "wieder",
+     "start": 58.674,
+     "ende": 58.88
+    },
+    {
+     "w": "*aus*.",
+     "start": 59.0,
+     "ende": 60.0
+    }
+   ],
+   "schnitt": 55.78,
+   "ende": 60.099999999999994
+  },
+  {
+   "i": 15,
+   "start": 60.16,
+   "sprech_ende": 62.08,
+   "words": [
+    {
+     "w": "Jan",
+     "start": 60.16,
+     "ende": 60.64
+    },
+    {
+     "w": "hört",
+     "start": 60.693,
+     "ende": 60.96
+    },
+    {
+     "w": "auf",
+     "start": 61.02,
+     "ende": 61.2
+    },
+    {
+     "w": "zu",
+     "start": 61.28,
+     "ende": 61.44
+    },
+    {
+     "w": "*atmen*.",
+     "start": 61.52,
+     "ende": 62.08
+    }
+   ],
+   "schnitt": 60.099999999999994,
+   "ende": 62.46
+  },
+  {
+   "i": 16,
+   "start": 62.52,
+   "sprech_ende": 66.24,
+   "words": [
+    {
+     "w": "Wieder",
+     "start": 62.52,
+     "ende": 63.2
+    },
+    {
+     "w": "Stille.",
+     "start": 63.28,
+     "ende": 63.76
+    },
+    {
+     "w": "Nur",
+     "start": 64.02,
+     "ende": 64.8
+    },
+    {
+     "w": "irgendwo",
+     "start": 64.857,
+     "ende": 65.28
+    },
+    {
+     "w": "ein",
+     "start": 65.34,
+     "ende": 65.52
+    },
+    {
+     "w": "*Vogel*.",
+     "start": 65.64,
+     "ende": 66.24
+    }
+   ],
+   "schnitt": 62.46,
+   "ende": 66.468
+  },
+  {
+   "i": 17,
+   "start": 66.528,
+   "sprech_ende": 71.28,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 66.528,
+     "ende": 67.68
+    },
+    {
+     "w": "knallt",
+     "start": 67.76,
+     "ende": 68.24
+    },
+    {
+     "w": "es.",
+     "start": 68.347,
+     "ende": 68.88
+    },
+    {
+     "w": "Von",
+     "start": 68.96,
+     "ende": 69.2
+    },
+    {
+     "w": "hinten.",
+     "start": 69.264,
+     "ende": 69.76
+    },
+    {
+     "w": "*Scharfschützen*.",
+     "start": 70.12,
+     "ende": 71.28
+    }
+   ],
+   "schnitt": 66.468,
+   "ende": 71.46
+  },
+  {
+   "i": 18,
+   "start": 71.52,
+   "sprech_ende": 75.52,
+   "words": [
+    {
+     "w": "Sie",
+     "start": 71.52,
+     "ende": 72.24
+    },
+    {
+     "w": "schießen",
+     "start": 72.32,
+     "ende": 72.72
+    },
+    {
+     "w": "auf",
+     "start": 72.78,
+     "ende": 72.96
+    },
+    {
+     "w": "die",
+     "start": 72.98,
+     "ende": 73.04
+    },
+    {
+     "w": "Abteile,",
+     "start": 73.12,
+     "ende": 73.68
+    },
+    {
+     "w": "in",
+     "start": 73.733,
+     "ende": 73.84
+    },
+    {
+     "w": "denen",
+     "start": 73.893,
+     "ende": 74.16
+    },
+    {
+     "w": "die",
+     "start": 74.2,
+     "ende": 74.32
+    },
+    {
+     "w": "Kaper",
+     "start": 74.4,
+     "ende": 74.8
+    },
+    {
+     "w": "*schlafen*.",
+     "start": 74.848,
+     "ende": 75.52
+    }
+   ],
+   "schnitt": 71.46,
+   "ende": 75.67999999999999
+  },
+  {
+   "i": 19,
+   "start": 75.74,
+   "sprech_ende": 80.4,
+   "words": [
+    {
+     "w": "Und",
+     "start": 75.74,
+     "ende": 76.4
+    },
+    {
+     "w": "über",
+     "start": 76.464,
+     "ende": 76.72
+    },
+    {
+     "w": "dir:",
+     "start": 76.8,
+     "ende": 77.12
+    },
+    {
+     "w": "ein",
+     "start": 77.28,
+     "ende": 77.76
+    },
+    {
+     "w": "*Brüllen*,",
+     "start": 77.867,
+     "ende": 78.48
+    },
+    {
+     "w": "das",
+     "start": 78.52,
+     "ende": 78.64
+    },
+    {
+     "w": "den",
+     "start": 78.7,
+     "ende": 78.88
+    },
+    {
+     "w": "Boden",
+     "start": 78.96,
+     "ende": 79.36
+    },
+    {
+     "w": "zittern",
+     "start": 79.44,
+     "ende": 79.84
+    },
+    {
+     "w": "lässt.",
+     "start": 79.92,
+     "ende": 80.4
+    }
+   ],
+   "schnitt": 75.67999999999999,
+   "ende": 80.687
+  },
+  {
+   "i": 20,
+   "start": 80.747,
+   "sprech_ende": 85.36,
+   "words": [
+    {
+     "w": "Sechs",
+     "start": 80.747,
+     "ende": 81.76
+    },
+    {
+     "w": "Kampfjets.",
+     "start": 81.84,
+     "ende": 82.8
+    },
+    {
+     "w": "So",
+     "start": 83.013,
+     "ende": 83.44
+    },
+    {
+     "w": "tief,",
+     "start": 83.56,
+     "ende": 84.16
+    },
+    {
+     "w": "dass",
+     "start": 84.192,
+     "ende": 84.32
+    },
+    {
+     "w": "du",
+     "start": 84.373,
+     "ende": 84.48
+    },
+    {
+     "w": "dich",
+     "start": 84.512,
+     "ende": 84.64
+    },
+    {
+     "w": "*duckst*.",
+     "start": 84.704,
+     "ende": 85.36
+    }
+   ],
+   "schnitt": 80.687,
+   "ende": 85.56
+  },
+  {
+   "i": 21,
+   "start": 85.62,
+   "sprech_ende": 88.16,
+   "words": [
+    {
+     "w": "Das",
+     "start": 85.62,
+     "ende": 86.4
+    },
+    {
+     "w": "ist",
+     "start": 86.5,
+     "ende": 86.8
+    },
+    {
+     "w": "das",
+     "start": 86.82,
+     "ende": 86.88
+    },
+    {
+     "w": "*Signal*.",
+     "start": 86.983,
+     "ende": 88.16
+    }
+   ],
+   "schnitt": 85.56,
+   "ende": 88.28699999999999
+  },
+  {
+   "i": 22,
+   "start": 88.347,
+   "sprech_ende": 91.12,
+   "words": [
+    {
+     "w": "Du",
+     "start": 88.347,
+     "ende": 88.72
+    },
+    {
+     "w": "rennst.",
+     "start": 88.78,
+     "ende": 89.44
+    },
+    {
+     "w": "Über",
+     "start": 89.52,
+     "ende": 89.84
+    },
+    {
+     "w": "das",
+     "start": 89.9,
+     "ende": 90.08
+    },
+    {
+     "w": "offene",
+     "start": 90.14,
+     "ende": 90.48
+    },
+    {
+     "w": "*Feld*.",
+     "start": 90.576,
+     "ende": 91.12
+    }
+   ],
+   "schnitt": 88.28699999999999,
+   "ende": 91.38
+  },
+  {
+   "i": 23,
+   "start": 91.44,
+   "sprech_ende": 95.92,
+   "words": [
+    {
+     "w": "Fünf",
+     "start": 91.44,
+     "ende": 92.0
+    },
+    {
+     "w": "Teams.",
+     "start": 92.093,
+     "ende": 92.72
+    },
+    {
+     "w": "Fünf",
+     "start": 92.92,
+     "ende": 93.36
+    },
+    {
+     "w": "Türen.",
+     "start": 93.44,
+     "ende": 94.001
+    },
+    {
+     "w": "*Gleichzeitig*.",
+     "start": 94.24,
+     "ende": 95.92
+    }
+   ],
+   "schnitt": 91.38,
+   "ende": 95.993
+  },
+  {
+   "i": 24,
+   "start": 96.053,
+   "sprech_ende": 100.8,
+   "words": [
+    {
+     "w": "Es",
+     "start": 96.053,
+     "ende": 96.32
+    },
+    {
+     "w": "knallt",
+     "start": 96.373,
+     "ende": 96.8
+    },
+    {
+     "w": "an",
+     "start": 96.88,
+     "ende": 97.04
+    },
+    {
+     "w": "allen",
+     "start": 97.08,
+     "ende": 97.28
+    },
+    {
+     "w": "Türen",
+     "start": 97.4,
+     "ende": 97.84
+    },
+    {
+     "w": "im",
+     "start": 97.947,
+     "ende": 98.16
+    },
+    {
+     "w": "selben",
+     "start": 98.24,
+     "ende": 98.56
+    },
+    {
+     "w": "Moment.",
+     "start": 98.651,
+     "ende": 99.28
+    },
+    {
+     "w": "Du",
+     "start": 99.573,
+     "ende": 100.16
+    },
+    {
+     "w": "bist",
+     "start": 100.192,
+     "ende": 100.32
+    },
+    {
+     "w": "*drin*.",
+     "start": 100.373,
+     "ende": 100.8
+    }
+   ],
+   "schnitt": 95.993,
+   "ende": 101.087
+  },
+  {
+   "i": 25,
+   "start": 101.147,
+   "sprech_ende": 106.4,
+   "words": [
+    {
+     "w": "Rauch.",
+     "start": 101.147,
+     "ende": 102.24
+    },
+    {
+     "w": "Schreie.",
+     "start": 102.42,
+     "ende": 103.92
+    },
+    {
+     "w": "„*Runter*!",
+     "start": 104.2,
+     "ende": 105.04
+    },
+    {
+     "w": "Alle",
+     "start": 105.168,
+     "ende": 105.68
+    },
+    {
+     "w": "runter!“",
+     "start": 105.74,
+     "ende": 106.4
+    }
+   ],
+   "schnitt": 101.087,
+   "ende": 106.6
+  },
+  {
+   "i": 26,
+   "start": 106.66,
+   "sprech_ende": 110.88,
+   "words": [
+    {
+     "w": "Ein",
+     "start": 106.66,
+     "ende": 107.44
+    },
+    {
+     "w": "Kaper",
+     "start": 107.48,
+     "ende": 107.84
+    },
+    {
+     "w": "hebt",
+     "start": 107.904,
+     "ende": 108.16
+    },
+    {
+     "w": "die",
+     "start": 108.18,
+     "ende": 108.24
+    },
+    {
+     "w": "Hände.",
+     "start": 108.28,
+     "ende": 109.28
+    },
+    {
+     "w": "Regel",
+     "start": 109.373,
+     "ende": 109.84
+    },
+    {
+     "w": "*zwei*.",
+     "start": 109.952,
+     "ende": 110.88
+    }
+   ],
+   "schnitt": 106.6,
+   "ende": 111.06
+  },
+  {
+   "i": 27,
+   "start": 111.12,
+   "sprech_ende": 114.8,
+   "words": [
+    {
+     "w": "Drei",
+     "start": 111.12,
+     "ende": 111.6
+    },
+    {
+     "w": "Minuten.",
+     "start": 111.69,
+     "ende": 112.4
+    },
+    {
+     "w": "Es",
+     "start": 112.773,
+     "ende": 113.52
+    },
+    {
+     "w": "ist",
+     "start": 113.56,
+     "ende": 113.68
+    },
+    {
+     "w": "*vorbei*.",
+     "start": 113.74,
+     "ende": 114.8
+    }
+   ],
+   "schnitt": 111.06,
+   "ende": 114.88
+  },
+  {
+   "i": 28,
+   "start": 114.94,
+   "sprech_ende": 118.401,
+   "words": [
+    {
+     "w": "Die",
+     "start": 114.94,
+     "ende": 115.36
+    },
+    {
+     "w": "Geiseln",
+     "start": 115.44,
+     "ende": 116.0
+    },
+    {
+     "w": "stolpern",
+     "start": 116.048,
+     "ende": 116.48
+    },
+    {
+     "w": "raus.",
+     "start": 116.56,
+     "ende": 117.12
+    },
+    {
+     "w": "Ins",
+     "start": 117.22,
+     "ende": 117.52
+    },
+    {
+     "w": "erste",
+     "start": 117.587,
+     "ende": 117.92
+    },
+    {
+     "w": "*Licht*.",
+     "start": 118.0,
+     "ende": 118.401
+    }
+   ],
+   "schnitt": 114.88,
+   "ende": 118.553
+  },
+  {
+   "i": 29,
+   "start": 118.613,
+   "sprech_ende": 125.52,
+   "words": [
+    {
+     "w": "Du",
+     "start": 118.613,
+     "ende": 119.21360869565217
+    },
+    {
+     "w": "zählst",
+     "start": 119.21360869565217,
+     "ende": 121.0154347826087
+    },
+    {
+     "w": "mit.",
+     "start": 121.0154347826087,
+     "ende": 122.21665217391305
+    },
+    {
+     "w": "47.",
+     "start": 122.21665217391305,
+     "ende": 123.1175652173913
+    },
+    {
+     "w": "48.",
+     "start": 123.1175652173913,
+     "ende": 124.01847826086956
+    },
+    {
+     "w": "*49*.",
+     "start": 124.01847826086956,
+     "ende": 125.52
+    }
+   ],
+   "schnitt": 118.553,
+   "ende": 125.82
+  },
+  {
+   "i": 30,
+   "start": 125.88,
+   "sprech_ende": 129.48,
+   "words": [
+    {
+     "w": "Jan",
+     "start": 125.88,
+     "ende": 126.96
+    },
+    {
+     "w": "grinst.",
+     "start": 127.04,
+     "ende": 127.76
+    },
+    {
+     "w": "*Geschafft*.",
+     "start": 127.88,
+     "ende": 129.48
+    }
+   ],
+   "schnitt": 125.82,
+   "ende": 129.54
+  },
+  {
+   "i": 31,
+   "start": 129.6,
+   "sprech_ende": 132.0,
+   "words": [
+    {
+     "w": "Aber",
+     "start": 129.6,
+     "ende": 130.08
+    },
+    {
+     "w": "zwei",
+     "start": 130.176,
+     "ende": 130.56
+    },
+    {
+     "w": "kommen",
+     "start": 130.629,
+     "ende": 131.04
+    },
+    {
+     "w": "nicht",
+     "start": 131.093,
+     "ende": 131.36
+    },
+    {
+     "w": "*raus*.",
+     "start": 131.4,
+     "ende": 132.0
+    }
+   ],
+   "schnitt": 129.54,
+   "ende": 132.132
+  },
+  {
+   "i": 32,
+   "start": 132.192,
+   "sprech_ende": 137.2,
+   "words": [
+    {
+     "w": "Eine",
+     "start": 132.192,
+     "ende": 132.96
+    },
+    {
+     "w": "Frau",
+     "start": 133.04,
+     "ende": 133.36
+    },
+    {
+     "w": "hatte",
+     "start": 133.413,
+     "ende": 133.68
+    },
+    {
+     "w": "dort",
+     "start": 133.728,
+     "ende": 133.92
+    },
+    {
+     "w": "geschlafen,",
+     "start": 133.96,
+     "ende": 134.88
+    },
+    {
+     "w": "wo",
+     "start": 134.933,
+     "ende": 135.04
+    },
+    {
+     "w": "vorher",
+     "start": 135.14,
+     "ende": 135.6
+    },
+    {
+     "w": "ein",
+     "start": 135.66,
+     "ende": 135.84
+    },
+    {
+     "w": "Kaper",
+     "start": 135.92,
+     "ende": 136.32
+    },
+    {
+     "w": "*Wache*",
+     "start": 136.4,
+     "ende": 136.72
+    },
+    {
+     "w": "hielt.",
+     "start": 136.773,
+     "ende": 137.2
+    }
+   ],
+   "schnitt": 132.132,
+   "ende": 137.42
+  },
+  {
+   "i": 33,
+   "start": 137.48,
+   "sprech_ende": 141.44,
+   "words": [
+    {
+     "w": "Hinter",
+     "start": 137.48,
+     "ende": 138.0
+    },
+    {
+     "w": "*Zeitungen*.",
+     "start": 138.08,
+     "ende": 139.16
+    },
+    {
+     "w": "Wo",
+     "start": 139.307,
+     "ende": 139.6
+    },
+    {
+     "w": "niemand",
+     "start": 139.653,
+     "ende": 140.16
+    },
+    {
+     "w": "reinsehen",
+     "start": 140.24,
+     "ende": 140.8
+    },
+    {
+     "w": "konnte.",
+     "start": 140.869,
+     "ende": 141.44
+    }
+   ],
+   "schnitt": 137.42,
+   "ende": 141.78
+  },
+  {
+   "i": 34,
+   "start": 141.84,
+   "sprech_ende": 150.8,
+   "words": [
+    {
+     "w": "Das",
+     "start": 141.84,
+     "ende": 142.32
+    },
+    {
+     "w": "ist",
+     "start": 142.32,
+     "ende": 142.8
+    },
+    {
+     "w": "wirklich",
+     "start": 142.8,
+     "ende": 144.08
+    },
+    {
+     "w": "passiert.",
+     "start": 144.08,
+     "ende": 145.52
+    },
+    {
+     "w": "De",
+     "start": 145.52,
+     "ende": 145.84
+    },
+    {
+     "w": "Punt,",
+     "start": 145.84,
+     "ende": 146.64000000000001
+    },
+    {
+     "w": "Niederlande.",
+     "start": 146.64000000000001,
+     "ende": 148.56
+    },
+    {
+     "w": "11.",
+     "start": 148.56,
+     "ende": 149.04000000000002
+    },
+    {
+     "w": "Juni",
+     "start": 149.04000000000002,
+     "ende": 149.68
+    },
+    {
+     "w": "*1977*.",
+     "start": 149.68,
+     "ende": 150.8
+    }
+   ],
+   "schnitt": 141.78,
+   "ende": 151.63102
+  }
+ ]
+}
