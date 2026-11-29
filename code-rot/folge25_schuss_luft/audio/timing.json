@@ -1,0 +1,637 @@
+{
+ "gesamt": 58.844082,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "sprech_ende": 5.6,
+   "words": [
+    {
+     "w": "Silvester.",
+     "start": 0.0,
+     "ende": 1.2
+    },
+    {
+     "w": "Mitternacht.",
+     "start": 1.44,
+     "ende": 2.4
+    },
+    {
+     "w": "Jemand",
+     "start": 2.84,
+     "ende": 3.68
+    },
+    {
+     "w": "schießt",
+     "start": 3.8,
+     "ende": 4.24
+    },
+    {
+     "w": "aus",
+     "start": 4.28,
+     "ende": 4.4
+    },
+    {
+     "w": "Freude",
+     "start": 4.48,
+     "ende": 4.88
+    },
+    {
+     "w": "in",
+     "start": 4.933,
+     "ende": 5.04
+    },
+    {
+     "w": "den",
+     "start": 5.08,
+     "ende": 5.2
+    },
+    {
+     "w": "*Himmel*.",
+     "start": 5.24,
+     "ende": 5.6
+    }
+   ],
+   "schnitt": 0.0,
+   "ende": 5.74
+  },
+  {
+   "i": 1,
+   "start": 5.8,
+   "sprech_ende": 11.16,
+   "words": [
+    {
+     "w": "Die",
+     "start": 5.8,
+     "ende": 6.4
+    },
+    {
+     "w": "Kugel",
+     "start": 6.44,
+     "ende": 6.8
+    },
+    {
+     "w": "steigt.",
+     "start": 6.88,
+     "ende": 7.44
+    },
+    {
+     "w": "Über",
+     "start": 7.616,
+     "ende": 8.32
+    },
+    {
+     "w": "die",
+     "start": 8.36,
+     "ende": 8.48
+    },
+    {
+     "w": "Dächer.",
+     "start": 8.52,
+     "ende": 9.04
+    },
+    {
+     "w": "Durch",
+     "start": 9.16,
+     "ende": 9.76
+    },
+    {
+     "w": "das",
+     "start": 9.8,
+     "ende": 9.92
+    },
+    {
+     "w": "*Feuerwerk*.",
+     "start": 10.0,
+     "ende": 11.16
+    }
+   ],
+   "schnitt": 5.74,
+   "ende": 11.187999999999999
+  },
+  {
+   "i": 2,
+   "start": 11.248,
+   "sprech_ende": 15.04,
+   "words": [
+    {
+     "w": "Hunderte",
+     "start": 11.248,
+     "ende": 11.84
+    },
+    {
+     "w": "Meter",
+     "start": 11.907,
+     "ende": 12.24
+    },
+    {
+     "w": "hoch.",
+     "start": 12.32,
+     "ende": 12.72
+    },
+    {
+     "w": "Dann",
+     "start": 12.976,
+     "ende": 14.0
+    },
+    {
+     "w": "wird",
+     "start": 14.032,
+     "ende": 14.16
+    },
+    {
+     "w": "sie",
+     "start": 14.2,
+     "ende": 14.32
+    },
+    {
+     "w": "*langsamer*.",
+     "start": 14.373,
+     "ende": 15.04
+    }
+   ],
+   "schnitt": 11.187999999999999,
+   "ende": 15.16
+  },
+  {
+   "i": 3,
+   "start": 15.22,
+   "sprech_ende": 18.92,
+   "words": [
+    {
+     "w": "Und",
+     "start": 15.22,
+     "ende": 15.76
+    },
+    {
+     "w": "bleibt",
+     "start": 15.806,
+     "ende": 16.08
+    },
+    {
+     "w": "für",
+     "start": 16.12,
+     "ende": 16.24
+    },
+    {
+     "w": "einen",
+     "start": 16.293,
+     "ende": 16.56
+    },
+    {
+     "w": "Moment",
+     "start": 16.64,
+     "ende": 17.12
+    },
+    {
+     "w": "fast",
+     "start": 17.248,
+     "ende": 17.76
+    },
+    {
+     "w": "*stehen*.",
+     "start": 17.84,
+     "ende": 18.92
+    }
+   ],
+   "schnitt": 15.16,
+   "ende": 18.98
+  },
+  {
+   "i": 4,
+   "start": 19.04,
+   "sprech_ende": 22.32,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 19.04,
+     "ende": 19.52
+    },
+    {
+     "w": "fällt",
+     "start": 19.56,
+     "ende": 19.76
+    },
+    {
+     "w": "sie",
+     "start": 19.8,
+     "ende": 19.92
+    },
+    {
+     "w": "zurück.",
+     "start": 19.989,
+     "ende": 20.56
+    },
+    {
+     "w": "Schneller",
+     "start": 20.672,
+     "ende": 21.36
+    },
+    {
+     "w": "und",
+     "start": 21.44,
+     "ende": 21.68
+    },
+    {
+     "w": "*schneller*.",
+     "start": 21.728,
+     "ende": 22.32
+    }
+   ],
+   "schnitt": 18.98,
+   "ende": 22.700000000000003
+  },
+  {
+   "i": 5,
+   "start": 22.76,
+   "sprech_ende": 27.92,
+   "words": [
+    {
+     "w": "Irgendwo",
+     "start": 22.76,
+     "ende": 23.68
+    },
+    {
+     "w": "unter",
+     "start": 23.747,
+     "ende": 24.08
+    },
+    {
+     "w": "ihr",
+     "start": 24.16,
+     "ende": 24.4
+    },
+    {
+     "w": "feiern",
+     "start": 24.533,
+     "ende": 25.04
+    },
+    {
+     "w": "Menschen",
+     "start": 25.093,
+     "ende": 25.52
+    },
+    {
+     "w": "auf",
+     "start": 25.58,
+     "ende": 25.76
+    },
+    {
+     "w": "Straßen",
+     "start": 25.84,
+     "ende": 26.48
+    },
+    {
+     "w": "und",
+     "start": 26.52,
+     "ende": 26.64
+    },
+    {
+     "w": "*Balkonen*.",
+     "start": 26.704,
+     "ende": 27.92
+    }
+   ],
+   "schnitt": 22.700000000000003,
+   "ende": 27.96
+  },
+  {
+   "i": 6,
+   "start": 28.02,
+   "sprech_ende": 30.081,
+   "words": [
+    {
+     "w": "Und",
+     "start": 28.02,
+     "ende": 28.32
+    },
+    {
+     "w": "sie",
+     "start": 28.36,
+     "ende": 28.48
+    },
+    {
+     "w": "hören",
+     "start": 28.533,
+     "ende": 28.88
+    },
+    {
+     "w": "den",
+     "start": 28.92,
+     "ende": 29.04
+    },
+    {
+     "w": "Schuss",
+     "start": 29.08,
+     "ende": 29.36
+    },
+    {
+     "w": "nicht",
+     "start": 29.4,
+     "ende": 29.6
+    },
+    {
+     "w": "einmal.",
+     "start": 29.669,
+     "ende": 30.081
+    }
+   ],
+   "schnitt": 27.96,
+   "ende": 30.447000000000003
+  },
+  {
+   "i": 7,
+   "start": 30.507,
+   "sprech_ende": 36.48,
+   "words": [
+    {
+     "w": "In",
+     "start": 30.507,
+     "ende": 30.7242
+    },
+    {
+     "w": "Los",
+     "start": 30.7242,
+     "ende": 31.05
+    },
+    {
+     "w": "Angeles",
+     "start": 31.05,
+     "ende": 31.810200000000002
+    },
+    {
+     "w": "wurden",
+     "start": 31.810200000000002,
+     "ende": 32.4618
+    },
+    {
+     "w": "118",
+     "start": 32.4618,
+     "ende": 32.7876
+    },
+    {
+     "w": "Menschen",
+     "start": 32.7876,
+     "ende": 33.6564
+    },
+    {
+     "w": "von",
+     "start": 33.6564,
+     "ende": 33.9822
+    },
+    {
+     "w": "solchen",
+     "start": 33.9822,
+     "ende": 34.742399999999996
+    },
+    {
+     "w": "Kugeln",
+     "start": 34.742399999999996,
+     "ende": 35.394
+    },
+    {
+     "w": "getroffen.",
+     "start": 35.394,
+     "ende": 36.48
+    }
+   ],
+   "schnitt": 30.447000000000003,
+   "ende": 36.5
+  },
+  {
+   "i": 8,
+   "start": 36.56,
+   "sprech_ende": 37.92,
+   "words": [
+    {
+     "w": "Die",
+     "start": 36.56,
+     "ende": 36.8
+    },
+    {
+     "w": "meisten",
+     "start": 36.86,
+     "ende": 37.28
+    },
+    {
+     "w": "am",
+     "start": 37.333,
+     "ende": 37.44
+    },
+    {
+     "w": "*Kopf*.",
+     "start": 37.5,
+     "ende": 37.92
+    }
+   ],
+   "schnitt": 36.5,
+   "ende": 38.339999999999996
+  },
+  {
+   "i": 9,
+   "start": 38.4,
+   "sprech_ende": 41.6,
+   "words": [
+    {
+     "w": "38",
+     "start": 38.4,
+     "ende": 38.72
+    },
+    {
+     "w": "von",
+     "start": 38.72,
+     "ende": 39.2
+    },
+    {
+     "w": "ihnen",
+     "start": 39.2,
+     "ende": 40.0
+    },
+    {
+     "w": "*starben*.",
+     "start": 40.0,
+     "ende": 41.6
+    }
+   ],
+   "schnitt": 38.339999999999996,
+   "ende": 41.753
+  },
+  {
+   "i": 10,
+   "start": 41.813,
+   "sprech_ende": 48.96,
+   "words": [
+    {
+     "w": "In",
+     "start": 41.813,
+     "ende": 42.032907692307695
+    },
+    {
+     "w": "einer",
+     "start": 42.032907692307695,
+     "ende": 42.582676923076924
+    },
+    {
+     "w": "einzigen",
+     "start": 42.582676923076924,
+     "ende": 43.4623076923077
+    },
+    {
+     "w": "Silvesternacht",
+     "start": 43.4623076923077,
+     "ende": 45.00166153846154
+    },
+    {
+     "w": "in",
+     "start": 45.00166153846154,
+     "ende": 45.221569230769234
+    },
+    {
+     "w": "Puerto",
+     "start": 45.221569230769234,
+     "ende": 45.881292307692306
+    },
+    {
+     "w": "Rico:",
+     "start": 45.881292307692306,
+     "ende": 46.43106153846154
+    },
+    {
+     "w": "19",
+     "start": 46.43106153846154,
+     "ende": 46.650969230769235
+    },
+    {
+     "w": "Verletzte.",
+     "start": 46.650969230769235,
+     "ende": 47.75050769230769
+    },
+    {
+     "w": "Ein",
+     "start": 47.75050769230769,
+     "ende": 48.08036923076923
+    },
+    {
+     "w": "*Toter*.",
+     "start": 48.08036923076923,
+     "ende": 48.96
+    }
+   ],
+   "schnitt": 41.753,
+   "ende": 49.18
+  },
+  {
+   "i": 11,
+   "start": 49.24,
+   "sprech_ende": 53.92,
+   "words": [
+    {
+     "w": "Wer",
+     "start": 49.24,
+     "ende": 50.08
+    },
+    {
+     "w": "in",
+     "start": 50.107,
+     "ende": 50.16
+    },
+    {
+     "w": "die",
+     "start": 50.18,
+     "ende": 50.24
+    },
+    {
+     "w": "Luft",
+     "start": 50.32,
+     "ende": 50.64
+    },
+    {
+     "w": "schießt,",
+     "start": 50.68,
+     "ende": 51.28
+    },
+    {
+     "w": "weiß",
+     "start": 51.36,
+     "ende": 51.68
+    },
+    {
+     "w": "nie,",
+     "start": 51.78,
+     "ende": 52.24
+    },
+    {
+     "w": "wo",
+     "start": 52.32,
+     "ende": 52.48
+    },
+    {
+     "w": "seine",
+     "start": 52.533,
+     "ende": 52.8
+    },
+    {
+     "w": "Kugel",
+     "start": 52.88,
+     "ende": 53.28
+    },
+    {
+     "w": "*landet*.",
+     "start": 53.344,
+     "ende": 53.92
+    }
+   ],
+   "schnitt": 49.18,
+   "ende": 54.419999999999995
+  },
+  {
+   "i": 12,
+   "start": 54.48,
+   "sprech_ende": 58.0,
+   "words": [
+    {
+     "w": "Hättest",
+     "start": 54.48,
+     "ende": 55.28
+    },
+    {
+     "w": "du",
+     "start": 55.333,
+     "ende": 55.44
+    },
+    {
+     "w": "gedacht,",
+     "start": 55.5,
+     "ende": 56.24
+    },
+    {
+     "w": "dass",
+     "start": 56.304,
+     "ende": 56.56
+    },
+    {
+     "w": "das",
+     "start": 56.62,
+     "ende": 56.8
+    },
+    {
+     "w": "*tödlich*",
+     "start": 56.88,
+     "ende": 57.36
+    },
+    {
+     "w": "sein",
+     "start": 57.408,
+     "ende": 57.6
+    },
+    {
+     "w": "kann?",
+     "start": 57.664,
+     "ende": 58.0
+    }
+   ],
+   "schnitt": 54.419999999999995,
+   "ende": 58.844082
+  }
+ ]
+}
