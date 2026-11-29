@@ -65,5 +65,5 @@ SHOTS = [
     S("Das Feuer war nie die Gefahr. Es war die *Ablenkung*.", anim="boden_feuer"),
     S("Damit alle nach vorne schauen. Und keiner nach *hinten*.", figuren=[fig("du_entschlossen", TIEF)], anim="boden_feuer", sfx="impact"),
 ]
-ANIM, ANIM_SHOTS = W.fertig(SHOTS, ANIM_BASIS, "CODE ROT · WARUM?", licht="nacht", kino=True)
+ANIM, ANIM_SHOTS = W.fertig(SHOTS, ANIM_BASIS, "CODE ROT · WARUM?", licht="nacht")
 TICKS_AUTO = True
