@@ -1,0 +1,744 @@
+{
+ "gesamt": 78.357551,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "sprech_ende": 6.4,
+   "words": [
+    {
+     "w": "Dein",
+     "start": 0.0,
+     "ende": 0.16
+    },
+    {
+     "w": "Herz",
+     "start": 0.24,
+     "ende": 0.56
+    },
+    {
+     "w": "rast.",
+     "start": 0.672,
+     "ende": 1.2
+    },
+    {
+     "w": "Du",
+     "start": 1.493,
+     "ende": 2.08
+    },
+    {
+     "w": "stehst",
+     "start": 2.133,
+     "ende": 2.48
+    },
+    {
+     "w": "vor",
+     "start": 2.52,
+     "ende": 2.64
+    },
+    {
+     "w": "einer",
+     "start": 2.68,
+     "ende": 2.88
+    },
+    {
+     "w": "Tür.",
+     "start": 3.02,
+     "ende": 3.88
+    },
+    {
+     "w": "Gleich",
+     "start": 4.1,
+     "ende": 4.8
+    },
+    {
+     "w": "geht",
+     "start": 4.864,
+     "ende": 5.12
+    },
+    {
+     "w": "sie",
+     "start": 5.18,
+     "ende": 5.36
+    },
+    {
+     "w": "*auf*.",
+     "start": 5.48,
+     "ende": 6.4
+    }
+   ],
+   "schnitt": 0.0,
+   "ende": 6.527
+  },
+  {
+   "i": 1,
+   "start": 6.587,
+   "sprech_ende": 11.12,
+   "words": [
+    {
+     "w": "Deine",
+     "start": 6.587,
+     "ende": 7.04
+    },
+    {
+     "w": "Hände",
+     "start": 7.08,
+     "ende": 7.44
+    },
+    {
+     "w": "zittern.",
+     "start": 7.52,
+     "ende": 8.16
+    },
+    {
+     "w": "Du",
+     "start": 8.4,
+     "ende": 8.88
+    },
+    {
+     "w": "hörst",
+     "start": 8.92,
+     "ende": 9.28
+    },
+    {
+     "w": "nur",
+     "start": 9.32,
+     "ende": 9.44
+    },
+    {
+     "w": "noch",
+     "start": 9.488,
+     "ende": 9.68
+    },
+    {
+     "w": "dein",
+     "start": 9.728,
+     "ende": 9.92
+    },
+    {
+     "w": "eigenes",
+     "start": 10.0,
+     "ende": 10.56
+    },
+    {
+     "w": "*Herz*.",
+     "start": 10.656,
+     "ende": 11.12
+    }
+   ],
+   "schnitt": 6.527,
+   "ende": 11.42
+  },
+  {
+   "i": 2,
+   "start": 11.48,
+   "sprech_ende": 15.92,
+   "words": [
+    {
+     "w": "Genau",
+     "start": 11.48,
+     "ende": 12.8
+    },
+    {
+     "w": "in",
+     "start": 12.88,
+     "ende": 13.04
+    },
+    {
+     "w": "solchen",
+     "start": 13.1,
+     "ende": 13.52
+    },
+    {
+     "w": "Momenten",
+     "start": 13.577,
+     "ende": 14.08
+    },
+    {
+     "w": "passieren",
+     "start": 14.16,
+     "ende": 14.72
+    },
+    {
+     "w": "*Fehler*.",
+     "start": 14.8,
+     "ende": 15.92
+    }
+   ],
+   "schnitt": 11.42,
+   "ende": 16.02
+  },
+  {
+   "i": 3,
+   "start": 16.08,
+   "sprech_ende": 21.44,
+   "words": [
+    {
+     "w": "Deshalb",
+     "start": 16.08,
+     "ende": 16.88
+    },
+    {
+     "w": "trainieren",
+     "start": 16.92,
+     "ende": 17.36
+    },
+    {
+     "w": "Polizisten",
+     "start": 17.42,
+     "ende": 18.16
+    },
+    {
+     "w": "etwas,",
+     "start": 18.253,
+     "ende": 19.04
+    },
+    {
+     "w": "das",
+     "start": 19.1,
+     "ende": 19.28
+    },
+    {
+     "w": "fast",
+     "start": 19.36,
+     "ende": 19.68
+    },
+    {
+     "w": "lächerlich",
+     "start": 19.787,
+     "ende": 20.4
+    },
+    {
+     "w": "einfach",
+     "start": 20.46,
+     "ende": 20.88
+    },
+    {
+     "w": "*klingt*.",
+     "start": 20.96,
+     "ende": 21.44
+    }
+   ],
+   "schnitt": 16.02,
+   "ende": 21.94
+  },
+  {
+   "i": 4,
+   "start": 22.0,
+   "sprech_ende": 24.32,
+   "words": [
+    {
+     "w": "Vier",
+     "start": 22.0,
+     "ende": 22.72
+    },
+    {
+     "w": "Sekunden",
+     "start": 22.78,
+     "ende": 23.36
+    },
+    {
+     "w": "*einatmen*.",
+     "start": 23.46,
+     "ende": 24.32
+    }
+   ],
+   "schnitt": 21.94,
+   "ende": 24.580000000000002
+  },
+  {
+   "i": 5,
+   "start": 24.64,
+   "sprech_ende": 26.4,
+   "words": [
+    {
+     "w": "Vier",
+     "start": 24.64,
+     "ende": 25.12
+    },
+    {
+     "w": "Sekunden",
+     "start": 25.18,
+     "ende": 25.68
+    },
+    {
+     "w": "*halten*.",
+     "start": 25.771,
+     "ende": 26.4
+    }
+   ],
+   "schnitt": 24.580000000000002,
+   "ende": 26.740000000000002
+  },
+  {
+   "i": 6,
+   "start": 26.8,
+   "sprech_ende": 29.04,
+   "words": [
+    {
+     "w": "Vier",
+     "start": 26.8,
+     "ende": 27.28
+    },
+    {
+     "w": "Sekunden",
+     "start": 27.34,
+     "ende": 27.84
+    },
+    {
+     "w": "*ausatmen*.",
+     "start": 27.98,
+     "ende": 29.04
+    }
+   ],
+   "schnitt": 26.740000000000002,
+   "ende": 29.3
+  },
+  {
+   "i": 7,
+   "start": 29.36,
+   "sprech_ende": 33.12,
+   "words": [
+    {
+     "w": "Vier",
+     "start": 29.36,
+     "ende": 29.76
+    },
+    {
+     "w": "Sekunden",
+     "start": 29.82,
+     "ende": 30.32
+    },
+    {
+     "w": "halten.",
+     "start": 30.4,
+     "ende": 30.96
+    },
+    {
+     "w": "Und",
+     "start": 31.18,
+     "ende": 31.84
+    },
+    {
+     "w": "wieder",
+     "start": 31.897,
+     "ende": 32.24
+    },
+    {
+     "w": "von",
+     "start": 32.32,
+     "ende": 32.56
+    },
+    {
+     "w": "*vorn*.",
+     "start": 32.64,
+     "ende": 33.12
+    }
+   ],
+   "schnitt": 29.3,
+   "ende": 33.364
+  },
+  {
+   "i": 8,
+   "start": 33.424,
+   "sprech_ende": 38.08,
+   "words": [
+    {
+     "w": "Forscher",
+     "start": 33.424,
+     "ende": 34.8
+    },
+    {
+     "w": "haben",
+     "start": 34.853,
+     "ende": 35.12
+    },
+    {
+     "w": "das",
+     "start": 35.16,
+     "ende": 35.28
+    },
+    {
+     "w": "mit",
+     "start": 35.32,
+     "ende": 35.44
+    },
+    {
+     "w": "Spezialeinheiten",
+     "start": 35.52,
+     "ende": 36.56
+    },
+    {
+     "w": "der",
+     "start": 36.6,
+     "ende": 36.72
+    },
+    {
+     "w": "Polizei",
+     "start": 36.78,
+     "ende": 37.28
+    },
+    {
+     "w": "*trainiert*.",
+     "start": 37.333,
+     "ende": 38.08
+    }
+   ],
+   "schnitt": 33.364,
+   "ende": 38.211999999999996
+  },
+  {
+   "i": 9,
+   "start": 38.272,
+   "sprech_ende": 43.28,
+   "words": [
+    {
+     "w": "Nach",
+     "start": 38.272,
+     "ende": 39.04
+    },
+    {
+     "w": "fünf",
+     "start": 39.1,
+     "ende": 39.44
+    },
+    {
+     "w": "Tagen",
+     "start": 39.52,
+     "ende": 40.0
+    },
+    {
+     "w": "konnten",
+     "start": 40.1,
+     "ende": 40.56
+    },
+    {
+     "w": "sie",
+     "start": 40.62,
+     "ende": 40.8
+    },
+    {
+     "w": "ihren",
+     "start": 40.84,
+     "ende": 41.04
+    },
+    {
+     "w": "Puls",
+     "start": 41.12,
+     "ende": 41.52
+    },
+    {
+     "w": "deutlich",
+     "start": 41.616,
+     "ende": 42.16
+    },
+    {
+     "w": "*senken*.",
+     "start": 42.24,
+     "ende": 43.28
+    }
+   ],
+   "schnitt": 38.211999999999996,
+   "ende": 43.407
+  },
+  {
+   "i": 10,
+   "start": 43.467,
+   "sprech_ende": 49.04,
+   "words": [
+    {
+     "w": "In",
+     "start": 43.467,
+     "ende": 43.84
+    },
+    {
+     "w": "einer",
+     "start": 43.88,
+     "ende": 44.08
+    },
+    {
+     "w": "anderen",
+     "start": 44.14,
+     "ende": 44.56
+    },
+    {
+     "w": "Studie",
+     "start": 44.624,
+     "ende": 45.12
+    },
+    {
+     "w": "spielten",
+     "start": 45.213,
+     "ende": 45.84
+    },
+    {
+     "w": "Polizeischüler",
+     "start": 45.9,
+     "ende": 46.96
+    },
+    {
+     "w": "einen",
+     "start": 47.013,
+     "ende": 47.28
+    },
+    {
+     "w": "gefährlichen",
+     "start": 47.34,
+     "ende": 47.92
+    },
+    {
+     "w": "Einsatz",
+     "start": 48.0,
+     "ende": 48.56
+    },
+    {
+     "w": "*durch*.",
+     "start": 48.627,
+     "ende": 49.04
+    }
+   ],
+   "schnitt": 43.407,
+   "ende": 49.199999999999996
+  },
+  {
+   "i": 11,
+   "start": 49.26,
+   "sprech_ende": 52.88,
+   "words": [
+    {
+     "w": "Die",
+     "start": 49.26,
+     "ende": 49.92
+    },
+    {
+     "w": "Paare",
+     "start": 50.027,
+     "ende": 50.48
+    },
+    {
+     "w": "mit",
+     "start": 50.54,
+     "ende": 50.72
+    },
+    {
+     "w": "taktischem",
+     "start": 50.76,
+     "ende": 51.28
+    },
+    {
+     "w": "Atmen",
+     "start": 51.387,
+     "ende": 51.84
+    },
+    {
+     "w": "waren",
+     "start": 51.92,
+     "ende": 52.32
+    },
+    {
+     "w": "*besser*.",
+     "start": 52.389,
+     "ende": 52.88
+    }
+   ],
+   "schnitt": 49.199999999999996,
+   "ende": 53.08
+  },
+  {
+   "i": 12,
+   "start": 53.14,
+   "sprech_ende": 59.28,
+   "words": [
+    {
+     "w": "Und",
+     "start": 53.14,
+     "ende": 53.92
+    },
+    {
+     "w": "jetzt",
+     "start": 53.987,
+     "ende": 54.32
+    },
+    {
+     "w": "das",
+     "start": 54.36,
+     "ende": 54.48
+    },
+    {
+     "w": "Beste:",
+     "start": 54.56,
+     "ende": 55.12
+    },
+    {
+     "w": "Du",
+     "start": 55.387,
+     "ende": 55.92
+    },
+    {
+     "w": "brauchst",
+     "start": 55.96,
+     "ende": 56.32
+    },
+    {
+     "w": "dafür",
+     "start": 56.387,
+     "ende": 56.72
+    },
+    {
+     "w": "keine",
+     "start": 56.773,
+     "ende": 57.04
+    },
+    {
+     "w": "Tür",
+     "start": 57.16,
+     "ende": 57.52
+    },
+    {
+     "w": "und",
+     "start": 57.62,
+     "ende": 57.92
+    },
+    {
+     "w": "keinen",
+     "start": 57.989,
+     "ende": 58.4
+    },
+    {
+     "w": "*Einsatz*.",
+     "start": 58.49,
+     "ende": 59.28
+    }
+   ],
+   "schnitt": 53.08,
+   "ende": 59.806999999999995
+  },
+  {
+   "i": 13,
+   "start": 59.867,
+   "sprech_ende": 67.44,
+   "words": [
+    {
+     "w": "Prüfung.",
+     "start": 59.867,
+     "ende": 61.92
+    },
+    {
+     "w": "Streit.",
+     "start": 62.016,
+     "ende": 62.72
+    },
+    {
+     "w": "Vorstellungsgespräch.",
+     "start": 62.96,
+     "ende": 64.8
+    },
+    {
+     "w": "Dein",
+     "start": 65.12,
+     "ende": 65.84
+    },
+    {
+     "w": "Herz",
+     "start": 65.936,
+     "ende": 66.32
+    },
+    {
+     "w": "rast",
+     "start": 66.4,
+     "ende": 66.72
+    },
+    {
+     "w": "*genauso*.",
+     "start": 66.78,
+     "ende": 67.44
+    }
+   ],
+   "schnitt": 59.806999999999995,
+   "ende": 67.94
+  },
+  {
+   "i": 14,
+   "start": 68.0,
+   "sprech_ende": 75.04,
+   "words": [
+    {
+     "w": "Vier",
+     "start": 68.0,
+     "ende": 68.8
+    },
+    {
+     "w": "rein.",
+     "start": 68.912,
+     "ende": 69.44
+    },
+    {
+     "w": "Vier",
+     "start": 69.84,
+     "ende": 70.48
+    },
+    {
+     "w": "halten.",
+     "start": 70.571,
+     "ende": 71.6
+    },
+    {
+     "w": "Vier",
+     "start": 71.84,
+     "ende": 72.24
+    },
+    {
+     "w": "raus.",
+     "start": 72.36,
+     "ende": 73.04
+    },
+    {
+     "w": "Vier",
+     "start": 73.36,
+     "ende": 73.84
+    },
+    {
+     "w": "*halten*.",
+     "start": 73.931,
+     "ende": 75.04
+    }
+   ],
+   "schnitt": 67.94,
+   "ende": 75.25999999999999
+  },
+  {
+   "i": 15,
+   "start": 75.32,
+   "sprech_ende": 77.52,
+   "words": [
+    {
+     "w": "Wann",
+     "start": 75.32,
+     "ende": 75.84
+    },
+    {
+     "w": "hättest",
+     "start": 75.88,
+     "ende": 76.24
+    },
+    {
+     "w": "du",
+     "start": 76.267,
+     "ende": 76.32
+    },
+    {
+     "w": "das",
+     "start": 76.42,
+     "ende": 76.72
+    },
+    {
+     "w": "*gebraucht*?",
+     "start": 76.78,
+     "ende": 77.52
+    }
+   ],
+   "schnitt": 75.25999999999999,
+   "ende": 78.357551
+  }
+ ]
+}
